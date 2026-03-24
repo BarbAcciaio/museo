@@ -1,0 +1,122 @@
+.page-hero--around {
+  background-image: url('https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2020/07/festa.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* ---- Committee ---- */
+.committee-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4xl);
+  align-items: center;
+}
+
+.committee-image {
+  height: 440px;
+  border-radius: var(--radius-xl);
+  background-image: url('https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2024/01/DSC_0009.jpg');
+  background-size: cover;
+  background-position: center;
+  background-color: var(--color-olive);
+}
+
+.committee-meta {
+  display: flex;
+  gap: var(--space-2xl);
+  margin-top: var(--space-2xl);
+  padding-top: var(--space-xl);
+  border-top: 1px solid var(--color-border);
+}
+
+.committee-meta__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.committee-meta__num {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-terracotta);
+  line-height: 1;
+}
+
+.committee-meta__label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ---- Events grid ---- */
+.around-header { margin-bottom: var(--space-2xl); }
+
+.around-events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+}
+
+.around-event-card {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-md);
+  border-left: 4px solid var(--accent, var(--color-terracotta));
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.around-event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+}
+
+.around-event-card__emoji {
+  font-size: 2.2rem;
+  margin-bottom: var(--space-md);
+}
+
+.around-event-card__date {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--accent, var(--color-terracotta));
+  margin-bottom: var(--space-sm);
+}
+
+.around-event-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--color-olive);
+  margin-bottom: var(--space-md);
+  line-height: 1.3;
+}
+
+.around-event-card__desc {
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+}
+
+/* ---- CTA ---- */
+.section--olive { background: var(--color-olive); }
+
+.around-cta { padding: var(--space-4xl) 0; }
+
+/* ---- Responsive ---- */
+@media (max-width: 1024px) {
+  .around-events-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .committee-inner { grid-template-columns: 1fr; }
+  .committee-image { height: 280px; }
+  .around-events-grid { grid-template-columns: 1fr; }
+  .committee-meta { gap: var(--space-xl); }
+}

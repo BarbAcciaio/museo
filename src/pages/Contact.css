@@ -1,0 +1,162 @@
+.page-hero--contact {
+  background-image: url('https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2018/05/montefoscoli.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* ---- Contact grid layout ---- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: var(--space-4xl);
+  align-items: start;
+}
+
+.contact-info { display: flex; flex-direction: column; gap: var(--space-xl); }
+
+/* ---- Panels ---- */
+.contact-panel {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.contact-panel__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-lg) var(--space-xl);
+  background: var(--color-olive);
+  color: var(--color-white);
+}
+
+.contact-panel__header h3 {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+.contact-panel__body { padding: var(--space-xl); }
+
+/* ---- Hours table ---- */
+.hours-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; margin-bottom: var(--space-md); }
+
+.hours-table__row {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: var(--space-sm);
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid var(--color-border);
+  align-items: start;
+}
+
+.hours-table__row--header { font-weight: 700; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--color-text-muted); }
+
+.hours-table__day { font-weight: 600; color: var(--color-olive); }
+.hours-table__reservation { color: var(--color-text-muted); font-style: italic; }
+
+.contact-note {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  margin-top: var(--space-md);
+}
+
+/* ---- Contact details list ---- */
+.contact-details { display: flex; flex-direction: column; gap: var(--space-lg); list-style: none; }
+
+.contact-details li {
+  display: flex;
+  gap: var(--space-md);
+  align-items: flex-start;
+}
+
+.contact-detail-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  background: var(--color-cream);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-terracotta);
+}
+
+.contact-details li div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.contact-details strong { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-text-muted); }
+
+.contact-details span, .contact-details a {
+  font-size: 0.9rem;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+.contact-details a:hover { color: var(--color-terracotta); text-decoration: underline; }
+
+/* ---- Schools panel ---- */
+.contact-panel--schools .contact-panel__header { background: var(--color-terracotta); }
+.contact-panel--schools .contact-panel__header h3 { font-size: 0.95rem; }
+
+/* ---- Contact form ---- */
+.contact-form-wrap {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
+  box-shadow: var(--shadow-md);
+}
+
+.contact-form { display: flex; flex-direction: column; gap: var(--space-lg); }
+
+.form-group { display: flex; flex-direction: column; gap: var(--space-sm); }
+
+.form-group label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-text);
+  letter-spacing: 0.02em;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.75rem var(--space-md);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--color-text);
+  background: var(--color-surface);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  outline: none;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--color-terracotta);
+  box-shadow: 0 0 0 3px rgba(196,98,45,0.12);
+}
+
+.form-note {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 1024px) {
+  .contact-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .contact-form-wrap { padding: var(--space-xl); }
+}

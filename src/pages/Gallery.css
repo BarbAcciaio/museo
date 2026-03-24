@@ -1,0 +1,59 @@
+.page-hero--gallery {
+  background-image: url('https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2018/05/museo4.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* ---- Gallery Grid ---- */
+.gallery-grid {
+  columns: 3;
+  column-gap: var(--space-md);
+  gap: var(--space-md);
+}
+
+.gallery-item {
+  break-inside: avoid;
+  margin-bottom: var(--space-md);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  background: var(--color-cream-dark);
+}
+
+.gallery-item img {
+  width: 100%;
+  display: block;
+  transition: transform 0.4s ease;
+  min-height: 140px;
+  object-fit: cover;
+}
+
+.gallery-item:hover img { transform: scale(1.04); }
+
+.gallery-item__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(26,26,24,0.82) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-lg);
+}
+
+.gallery-item:hover .gallery-item__overlay { opacity: 1; }
+
+.gallery-item__overlay p {
+  font-size: 0.825rem;
+  color: rgba(255,255,255,0.9);
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .gallery-grid { columns: 2; }
+}
+
+@media (max-width: 480px) {
+  .gallery-grid { columns: 1; }
+}
