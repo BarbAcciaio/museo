@@ -1,0 +1,83 @@
+.legal-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(26, 26, 24, 0.8);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-xl);
+}
+
+.legal-modal-card {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  max-width: 650px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: var(--space-2xl);
+  position: relative;
+  box-shadow: var(--shadow-xl);
+  border-top: 4px solid var(--color-terracotta);
+}
+
+.legal-modal-close {
+  position: absolute;
+  top: var(--space-lg);
+  right: var(--space-lg);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-cream);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-olive);
+  transition: all var(--transition-fast);
+}
+
+.legal-modal-close:hover {
+  background: var(--color-terracotta);
+  color: var(--color-white);
+}
+
+.legal-modal-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.legal-modal-icon {
+  color: var(--color-terracotta);
+}
+
+.legal-modal-header h2 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--color-olive);
+}
+
+.legal-modal-body {
+  font-size: 0.925rem;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+.legal-modal-body h3 {
+  font-size: 1.1rem;
+  color: var(--color-terracotta);
+  margin-top: var(--space-lg);
+  margin-bottom: var(--space-xs);
+}
+
+.legal-modal-body ul {
+  margin-top: var(--space-sm);
+  padding-left: var(--space-md);
+}
+
+.legal-modal-body li {
+  margin-bottom: 0.4rem;
+}

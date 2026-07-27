@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { NavLink, Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Menu, X, Globe, Phone } from 'lucide-react'
+import { Menu, X, Globe, Phone, Ticket, CalendarCheck } from 'lucide-react'
 import './Header.css'
 
 export default function Header() {
@@ -28,16 +28,29 @@ export default function Header() {
   }
 
   const navLinks = [
-    { to: '/',                label: t('nav.home'),    end: true },
-    { to: '/museo',           label: t('nav.museum') },
-    { to: '/museo-e-dintorni',label: t('nav.around') },
-    { to: '/galleria',        label: t('nav.gallery') },
-    { to: '/eventi',          label: t('nav.events') },
-    { to: '/contatti',        label: t('nav.contact') },
+    { to: '/',                 label: t('nav.home'),     end: true },
+    { to: '/museo',            label: t('nav.museum') },
+    { to: '/pianifica-visita', label: t('nav.plan') },
+    { to: '/prenotazioni',     label: t('nav.booking') },
+    { to: '/museo-e-dintorni', label: t('nav.around') },
+    { to: '/galleria',         label: t('nav.gallery') },
+    { to: '/eventi',           label: t('nav.events') },
+    { to: '/contatti',         label: t('nav.contact') },
   ]
+
+  const getCurrentLangLabel = () => {
+    if (i18n.language === 'en') return 'EN'
+    if (i18n.language === 'de') return 'DE'
+    return 'IT'
+  }
 
   return (
     <>
+      {/* Accessibility Skip Link */}
+      <a href="#main-content" className="skip-link">
+        Salta al contenuto principale (Skip to main content)
+      </a>
+
       {/* Top info bar */}
       <div className="topbar">
         <div className="container topbar__inner">
@@ -47,6 +60,14 @@ export default function Header() {
             <a href="tel:+393200291217" className="topbar__phone">320 0291217</a>
             &nbsp;{t('topbar.riccardo')}
           </span>
+          <div className="topbar__quick-actions">
+            <Link to="/pianifica-visita" className="topbar__action-link">
+              <Ticket size={12} /> {t('nav.plan')}
+            </Link>
+            <Link to="/prenotazioni" className="topbar__action-link topbar__action-link--gold">
+              <CalendarCheck size={12} /> {t('common.book_visit')}
+            </Link>
+          </div>
         </div>
       </div>
 
@@ -91,9 +112,10 @@ export default function Header() {
                 className="lang-switcher__btn"
                 onClick={() => setLangOpen(!langOpen)}
                 aria-label="Change language"
+                aria-expanded={langOpen}
               >
                 <Globe size={16} />
-                <span>{i18n.language === 'it' ? 'IT' : 'EN'}</span>
+                <span>{getCurrentLangLabel()}</span>
               </button>
               {langOpen && (
                 <div className="lang-switcher__dropdown">
@@ -108,6 +130,12 @@ export default function Header() {
                     onClick={() => changeLanguage('en')}
                   >
                     🇬🇧 English
+                  </button>
+                  <button
+                    className={`lang-switcher__option ${i18n.language === 'de' ? 'active' : ''}`}
+                    onClick={() => changeLanguage('de')}
+                  >
+                    🇩🇪 Deutsch
                   </button>
                 </div>
               )}
@@ -143,6 +171,7 @@ export default function Header() {
         <div className="mobile-menu__lang">
           <button className={i18n.language === 'it' ? 'active' : ''} onClick={() => { changeLanguage('it'); setMenuOpen(false) }}>🇮🇹 Italiano</button>
           <button className={i18n.language === 'en' ? 'active' : ''} onClick={() => { changeLanguage('en'); setMenuOpen(false) }}>🇬🇧 English</button>
+          <button className={i18n.language === 'de' ? 'active' : ''} onClick={() => { changeLanguage('de'); setMenuOpen(false) }}>🇩🇪 Deutsch</button>
         </div>
         <div className="mobile-menu__contact">
           <a href="tel:+393200291217">📞 320 0291217</a>

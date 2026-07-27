@@ -2,6 +2,8 @@
   "nav": {
     "home": "Home",
     "museum": "Il Museo",
+    "plan": "Pianifica la visita",
+    "booking": "Prenotazioni & Scuole",
     "around": "Museo e dintorni",
     "gallery": "Galleria",
     "events": "Eventi",
@@ -9,7 +11,8 @@
   },
   "lang": {
     "it": "Italiano",
-    "en": "English"
+    "en": "English",
+    "de": "Deutsch"
   },
   "topbar": {
     "info": "Per info e prenotazioni Tel.",
@@ -19,14 +22,14 @@
     "subtitle": "Montefoscoli · Palaia · Pisa",
     "title": "Museo della Civiltà Contadina",
     "lead": "Un tuffo nel passato, un cammino sulle orme dei contadini. Scopri usi e costumi di un tempo attraverso i tesori conservati nelle cantine del Palazzo Vaccà Berlinghieri.",
-    "cta_visit": "Prenota la tua visita",
+    "cta_visit": "Pianifica la tua visita",
     "cta_discover": "Scopri il museo",
     "scroll_hint": "Scorri per scoprire"
   },
   "infostrip": {
     "free_entry_title": "Ingresso Libero",
     "free_entry_desc": "L'ingresso al museo è completamente gratuito",
-    "guided_tour_title": "Visite Guidate",
+    "guided_tour_title": "Visite Guidate Gratuitamente",
     "guided_tour_desc": "Guide esperte disponibili senza costi aggiuntivi",
     "open_sunday_title": "Aperto la Domenica",
     "open_sunday_desc": "Tutto l'anno, altri giorni su prenotazione"
@@ -34,7 +37,7 @@
   "home": {
     "about_label": "La nostra storia",
     "about_title": "Il Museo della Civiltà Contadina",
-    "about_text": "Inaugurato nel 1996 ed ampliato nel 2005 con la casa famiglia Vacca Berlinghieri, il museo è un tuffo nel passato. Visitando il museo potremmo riscoprire usi e costumi di un tempo passato ma non troppo.",
+    "about_text": "Inaugurato nel 1996 ed ampliato nel 2005 con la Casa Museo Vaccà Berlinghieri, il museo custodisce l'identità contadina e mezzadrile della Valdera. Un percorso suggestivo nelle cantine storiche del Palazzo Vaccà.",
     "about_cta": "Scopri di più",
     "hours_title": "Orari di Apertura",
     "hours_summer": "Orario Estivo",
@@ -43,8 +46,8 @@
     "hours_weekdays": "Lunedì – Sabato",
     "hours_by_reservation": "Solo su prenotazione",
     "hours_last_entry": "Ultimo ingresso 30 min prima della chiusura",
-    "booking_title": "Prenotazioni",
-    "booking_text": "Per info e prenotazioni è possibile chiamare e/o inviare un messaggio ai seguenti recapiti:",
+    "booking_title": "Prenotazioni & Scuole",
+    "booking_text": "Organizziamo visite guidate per gruppi, turisti e laboratori didattici per scolaresche:",
     "committee_title": "Il Comitato",
     "committee_text": "Il Comitato di Promozione Culturale di Montefoscoli Onlus è un'associazione di volontari che promuove la cultura e la storia del territorio.",
     "committee_cta": "Scopri il comitato",
@@ -53,7 +56,9 @@
     "events_cta": "Tutti gli eventi",
     "reviews_label": "Cosa dicono di noi",
     "reviews_title": "I nostri visitatori",
-    "map_title": "Come raggiungerci"
+    "map_title": "Come raggiungerci",
+    "minerva_title": "Il Tempio di Minerva Medica",
+    "minerva_desc": "A breve distanza dal museo sorge il celebre Tempio di Minerva Medica (1823), tempio neoclassico immerso nei boschi di Montefoscoli."
   },
   "museum": {
     "label": "La nostra collezione",
@@ -75,19 +80,68 @@
     "highlight_transport_desc": "Carri tradizionali usati per il trasporto dei prodotti agricoli tra i campi e la fattoria.",
     "highlight_laundry": "Lavanderia",
     "highlight_laundry_desc": "La lavanderia per i signori proprietari — testimonianza degli usi domestici dell'epoca.",
-    "highlight_house": "Casa Museo",
+    "highlight_house": "Casa Museo Vaccà",
     "highlight_house_desc": "La dimora della famiglia Vaccà Berlinghieri: un racconto di storia politica e sociale del territorio.",
     "schools_title": "Proposte didattiche per le scuole",
     "schools_body": "Il museo offre percorsi didattici strutturati per scuole di ogni ordine e grado. Per qualsiasi necessità didattica, siamo a disposizione per progettare e/o modificare insieme agli insegnanti percorsi personalizzati.",
-    "schools_download": "Scarica le proposte didattiche",
-    "schools_contact": "Contattaci per le scuole",
+    "schools_download": "Scarica le proposte didattiche (PDF)",
+    "schools_contact": "Prenota laboratorio didattico",
     "network_title": "Rete Museale Valdera",
     "network_body": "Il Museo della Civiltà Contadina e la Casa Museo fanno parte della Rete Museale Valdera, aperte al pubblico per visite autonome e gruppi turistici."
+  },
+  "plan": {
+    "label": "Informazioni pratiche",
+    "title": "Pianifica la tua visita",
+    "lead": "Tutte le informazioni utili su orari, ingresso gratuito, indicazioni stradali, parcheggi ed accessibilità per disabili motori.",
+    "hours_sec": "Orari e Calendario Aperture",
+    "tickets_sec": "Tariffe e Biglietti",
+    "directions_sec": "Come Arrivare e Parcheggi",
+    "access_sec": "Accessibilità e Servizi",
+    "faq_sec": "Domande Frequenti (FAQ)",
+    "free_badge": "Ingresso 100% Gratuito",
+    "free_desc": "L'ingresso al Museo della Civiltà Contadina e le visite guidate domenicali sono completamente gratuiti per tutti i visitatori.",
+    "by_car": "In Auto",
+    "by_car_desc": "SGC FI-PI-LI (Uscita Pontedera). Seguire indicazioni per Palaia e successivamente per la frazione di Montefoscoli.",
+    "by_bus": "In Bus / Treno",
+    "by_bus_desc": "Stazione Ferroviaria di Pontedera-Casciana Terme, poi Bus Autolinee Toscane linea diretta per Montefoscoli.",
+    "parking": "Dove Parcheggiare",
+    "parking_desc": "Ampio parcheggio gratuito all'ingresso del borgo di Montefoscoli (Via Vaccà), a 150 metri a piedi dall'ingresso del museo.",
+    "disability": "Accessibilità per Disabili Motori",
+    "disability_desc": "I locali delle cantine del museo sono accessibili al piano terra. Contattaci per assistenza dedicata all'arrivo.",
+    "faq_1_q": "È necessaria la prenotazione per la visita domenicale?",
+    "faq_1_a": "No, la domenica l'accesso è libero durante gli orari di apertura. Per i giorni feriali (lunedì-sabato) è invece richiesta la prenotazione anticipata.",
+    "faq_2_q": "Gli animali domestici sono ammessi?",
+    "faq_2_a": "Sì, i cani di piccola e media taglia tenuti al guinzaglio sono i benvenuti all'interno del museo.",
+    "faq_3_q": "Quanto dura mediamente una visita?",
+    "faq_3_a": "La visita guidata del museo e delle cantine dura circa 45-60 minuti.",
+    "faq_4_q": "È consentito scattare fotografie?",
+    "faq_4_a": "Sì, è possibile scattare foto ad uso personale senza l'utilizzo del flash."
+  },
+  "booking": {
+    "label": "Prenotazioni e Didattica",
+    "title": "Prenota la tua visita guidata",
+    "lead": "Richiedi una visita guidata per gruppi, tour privati o scolaresche. Scegli la data e personalizza la tua esperienza.",
+    "form_title": "Modulo di Richiesta Prenotazione",
+    "type_label": "Tipologia Richiedente",
+    "type_school": "Scolaresca / Gruppo Didattico",
+    "type_group": "Gruppo Privato / Tour Operator",
+    "type_single": "Visitatore Singolo / Famiglia",
+    "date_label": "Data Preferita",
+    "time_label": "Fascia Oraria",
+    "people_label": "Numero Partecipanti",
+    "minerva_addon": "Includi anche la visita al Tempio di Minerva Medica",
+    "notes_label": "Note ed esigenze particolari",
+    "submit_btn": "Invia Richiesta Prenotazione",
+    "success_msg": "Richiesta inviata con successo! Ti risponderemo via email/telefono entro 24 ore per confermare la visita.",
+    "schools_section_title": "Offerta Didattica per le Scuole",
+    "school_infanzia": "Scuola dell'Infanzia: Il Mondo degli Animali e della Natura Contadina",
+    "school_primaria": "Scuola Primaria: Dal Grano al Pane e gli Antichi Mestieri",
+    "school_secondaria": "Scuola Secondaria: La Mezzadria in Toscana e la Storia Sociale"
   },
   "around": {
     "label": "Museo e dintorni",
     "title": "Vita intorno al museo",
-    "lead": "Il museo è sempre al centro di iniziative socio-culturali e ludiche. Durante l'anno si veste di mille colori ed altrettante iniziative.",
+    "lead": "Il museo è al centro di iniziative socio-culturali. Scopri il borgo di Montefoscoli, il Tempio di Minerva Medica e la Valdera.",
     "committee_label": "Il Comitato",
     "committee_title": "Comitato di Promozione Culturale di Montefoscoli",
     "committee_body": "Il Comitato di Promozione Culturale di Montefoscoli Onlus è un'associazione di volontari che si trova a Montefoscoli, un piccolo borgo in provincia di Pisa. Il 16 aprile 1996 un gruppo di persone, tutte volontarie e volenterose, inaugurarono il «Museo della Civiltà Contadina di Montefoscoli». Lo scopo dell'associazione è quello di preservare e tramandare la memoria storico-culturale della civiltà contadina, attraverso la promozione del territorio e la creazione di opportunità di crescita culturale.",
@@ -114,15 +168,19 @@
     "cta_contact": "Partecipa alle nostre iniziative"
   },
   "gallery": {
-    "label": "Galleria fotografica",
-    "title": "Le immagini del museo",
-    "lead": "Scorri le fotografie delle nostre collezioni, eventi e della vita del museo nel corso degli anni.",
+    "label": "Galleria fotografica e Media",
+    "title": "Immagini e Virtual Tour",
+    "lead": "Scorri le fotografie delle nostre collezioni oppure esplora il Virtual Tour 360° delle cantine storiche.",
+    "tab_photos": "Galleria Fotografica",
+    "tab_virtual": "Virtual Tour 360°",
     "filter_all": "Tutte",
     "filter_museum": "Il Museo",
     "filter_festa": "Festa Contadina",
     "filter_presepe": "Un giorno da presepe",
     "filter_luna": "Notti di luna piena",
-    "filter_events": "Altri eventi"
+    "filter_events": "Altri eventi",
+    "virtual_title": "Esplora le cantine in anteprima 360°",
+    "virtual_desc": "Un'esperienza immersiva negli spazi espositivi del Palazzo Vaccà Berlinghieri."
   },
   "events": {
     "label": "I nostri eventi",
@@ -133,8 +191,8 @@
   },
   "contact": {
     "label": "Vieni a trovarci",
-    "title": "Info e prenotazioni",
-    "lead": "Siamo felici di accoglierti al museo. Contattaci per prenotare una visita guidata o per qualsiasi informazione.",
+    "title": "Info e contatti",
+    "lead": "Siamo felici di accoglierti al museo. Contattaci per qualsiasi informazione pratico-logistica.",
     "hours_title": "Orari di apertura",
     "hours_note": "Ultimo ingresso 30 minuti prima della chiusura",
     "hours_sunday": "Domenica",
@@ -151,7 +209,7 @@
     "schools_title": "Proposte didattiche",
     "schools_text": "La nostra proposta didattica è disponibile per il download. Siamo a disposizione per progettare percorsi personalizzati insieme agli insegnanti.",
     "schools_download": "Scarica le proposte (PDF)",
-    "form_title": "Inviaci un messaggio",
+    "form_title": "Inviaci un messaggio rapido",
     "form_name": "Nome e cognome",
     "form_email": "Email",
     "form_phone": "Telefono (opzionale)",
@@ -160,12 +218,22 @@
     "form_note": "Risponderemo il prima possibile all'email indicata.",
     "map_title": "Come raggiungerci"
   },
+  "legal": {
+    "privacy_title": "Informativa sulla Privacy (Privacy Policy)",
+    "cookie_title": "Gestione Cookie",
+    "accessibility_title": "Dichiarazione di Accessibilità (WCAG 2.1 AA)",
+    "cookie_banner_text": "Questo sito utilizza solo cookie tecnici essenziali per garantire la corretta navigazione e accessibilità.",
+    "cookie_accept": "Accetta Tutti",
+    "cookie_essential": "Solo Essenziali",
+    "cookie_settings": "Personalizza"
+  },
   "footer": {
     "tagline": "Preservare e tramandare la memoria storico-culturale della civiltà contadina.",
     "links_title": "Link utili",
     "tax_code": "C.F.",
     "partners_title": "Reti e partner",
-    "privacy": "Privacy policy",
+    "privacy": "Privacy & Cookie Policy",
+    "accessibility": "Dichiarazione di Accessibilità",
     "rights": "Tutti i diritti riservati"
   },
   "common": {

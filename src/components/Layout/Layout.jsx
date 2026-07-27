@@ -1,10 +1,13 @@
 import { Outlet, useLocation } from 'react-router-dom'
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import Header from './Header'
 import Footer from './Footer'
+import CookieBanner from '../CookieBanner'
+import LegalModal from '../LegalModal'
 
 export default function Layout() {
   const { pathname } = useLocation()
+  const [legalModal, setLegalModal] = useState(null)
 
   // Scroll to top on route change
   useEffect(() => {
@@ -14,10 +17,15 @@ export default function Layout() {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
       <Header />
-      <main style={{ flex: 1 }}>
+      <main id="main-content" tabIndex="-1" style={{ flex: 1, outline: 'none' }}>
         <Outlet />
       </main>
       <Footer />
+      <CookieBanner
+        onOpenPrivacy={() => setLegalModal('privacy')}
+        onOpenCookiePolicy={() => setLegalModal('cookie')}
+      />
+      {legalModal && <LegalModal type={legalModal} onClose={() => setLegalModal(null)} />}
     </div>
   )
 }

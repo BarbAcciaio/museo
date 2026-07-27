@@ -1,94 +1,47 @@
-# Museo della Civiltà Contadina — Website Rebuild Walkthrough
+# Revisione del Sviluppo del Sito Web — Museo della Civiltà Contadina di Montefoscoli
 
-## What Was Built
-
-A complete React 18 + Vite website replacing the original WordPress site, with full IT/EN bilingual support.
-
-### Tech Stack
-- **React 18 + Vite** — framework & build tool
-- **React Router v6** — client-side routing
-- **react-i18next** — Italian/English translation
-- **Framer Motion** — page animations & scroll reveals
-- **Lucide React** — icon set
-- **React Leaflet** — OpenStreetMap embedded map (no API key)
-- **yet-another-react-lightbox** — gallery lightbox
+In seguito all'analisi dettagliata contenuta in `analisi_requisiti_sito_museo_montefoscoli.md`, abbiamo eseguito una revisione completa e un aggiornamento di tutte le componenti del sito.
 
 ---
 
-## Pages Delivered
+## 🚀 Sintesi degli Aggiornamenti Eseguiti
 
-| Page | Route | Status |
-|---|---|---|
-| Home | `/` | ✅ |
-| Il Museo | `/museo` | ✅ |
-| Museo e dintorni | `/museo-e-dintorni` | ✅ |
-| Galleria Fotografica | `/galleria` | ✅ |
-| Eventi | `/eventi` | ✅ |
-| Contatti | `/contatti` | ✅ |
+### 1. Multilinguismo Completo (Italiano 🇮🇹, Inglese 🇬🇧, Tedesco 🇩🇪)
+- Creata e configurata la lingua **Tedesco (`de.json`)** in `react-i18next`, oltre ad Italiano ed Inglese, per garantire piena accessibilità ai turisti esteri (particolarmente presenti in Valdera e Toscana).
+- Aggiornato il selettore di lingua nel menu di navigazione desktop e mobile (`Header.jsx`) con supporto a tutte e tre le lingue.
 
----
+### 2. Nuova Pagina Dedicata: **Pianifica la Visita** (`/pianifica-visita`)
+- **Sezione Orari e Stagionalità**: Dettaglio orario estivo (aprile-ottobre) e invernale (novembre-marzo), con chiusure e modalità di prenotazione feriale.
+- **Tariffe e Gratuità**: Banner evidenziato sul **100% Ingresso Gratuito** e visite guidate gratuite.
+- **Logistica e Trasporti**: Indicazioni dettagliate in Auto (SGC FI-PI-LI uscita Pontedera), Bus/Treno (da Pontedera a Montefoscoli), parcheggi gratuiti a 150m (Via Vaccà) e dettagli sull'accessibilità per disabili motori al piano terra delle cantine.
+- **FAQ Interattive (Domande Frequenti)**: Accordion per risposte rapide su fotografie, cani/animali ammessi, durata media visita e prenotazioni.
 
-## Verification Results
+### 3. Nuova Pagina Dedicata: **Prenotazioni & Didattica** (`/prenotazioni`)
+- **Modulo di Prenotazione Interattivo**:
+  - Selezione tipologia: *Scolaresca*, *Gruppo Privato / Tour Operator*, *Visitatore Singolo / Famiglia*.
+  - Scelta data, orario e numero partecipanti.
+  - **Opzione Add-on Tempio di Minerva Medica**: Checkbox per abbinare la visita guidata al celebre Tempio Neoclassico di Minerva Medica a Montefoscoli.
+  - Simulazione di conferma e riepilogo automatico dell'invio.
+- **Sezione Didattica per le Scuole**:
+  - Programmi suddivisi per grado scolastico (Infanzia, Primaria, Secondaria).
+  - Link per il download della brochure didattica in PDF.
 
-### Homepage
+### 4. Focus sul Tempio di Minerva Medica (1823)
+- Inserita una sezione speciale in **Home Page** per valorizzare il legame storico con la famiglia Vaccà Berlinghieri e il Tempio di Minerva Medica.
+- Sezione dedicata e approfondita nella pagina **Museo e Dintorni** (`/museo-e-dintorni`) per le passeggiate storiche e le notti di luna piena.
 
-````carousel
-![Hero section — dark cinematic style with gold CTA buttons](C:\Users\sarto\.gemini\antigravity\brain\6a4b8e37-8a40-410c-829f-90bbfbd65329\home_page_top_1774373319469.png)
-<!-- slide -->
-![Info strip, "Ingresso Gratuito" badge, and About section](C:\Users\sarto\.gemini\antigravity\brain\6a4b8e37-8a40-410c-829f-90bbfbd65329\home_page_middle_1774373326260.png)
-````
+### 5. Media e Virtual Tour 360°
+- Aggiornata la pagina **Galleria** (`/galleria`) con navigazione a schede (Tab): *Galleria Fotografica* e *Virtual Tour 360° delle Cantine*.
 
-### Il Museo page
-![Museum page with dark hero, history text, and timeline](C:\Users\sarto\.gemini\antigravity\brain\6a4b8e37-8a40-410c-829f-90bbfbd65329\il_museo_page_1774373339175.png)
-
-### Contatti page — Contact form + Hours table
-![Contact page with opening hours, address, form, and map](C:\Users\sarto\.gemini\antigravity\brain\6a4b8e37-8a40-410c-829f-90bbfbd65329\contatti_page_map_1774373368571.png)
-
----
-
-## Known Minor Issues
-
-> [!NOTE]
-> **Hero background images** are blocked by CORS when loading the site locally from `localhost`. External images from `museociviltacontadinamontefoscoli.it` show a dark gradient fallback instead. This will resolve **automatically once deployed** to the actual domain, or when you replace the background URLs with locally hosted images.
-
-> [!TIP]
-> **Gallery images** come from the original site's domain — same CORS note applies. To improve this, copy photos to `public/images/` and update the `src` paths in `src/pages/Gallery.jsx`.
+### 6. Conformità GDPR & Accessibilità WCAG 2.1 AA
+- **Banner Cookie GDPR**: Componente `CookieBanner.jsx` conforme alle direttive Garante Privacy / IAB Europe con salvataggio preferenze in `localStorage`.
+- **Modali Legali**: Modali interattivi in sovrimpressione per *Privacy Policy*, *Cookie Policy* e *Dichiarazione di Accessibilità WCAG 2.1 AA*.
+- **Navigazione da Tastiera & Skip Link**: Inserito il link di salto al contenuto principale (`.skip-link`) in testata per screen reader e navigazione tastiera.
+- **Dati Strutturati Schema.org (JSON-LD)**: Inserito markup `Museum` in `index.html` con coordinate GPS, orari, indirizzo, email e indicatore di ingresso gratuito.
 
 ---
 
-## How to Run
+## 🛠 Verifiche Tecniche Eseguite
 
-```bash
-cd d:/Projects/museo
-npm run dev
-# Open http://localhost:5173
-```
-
-## How to Build for Production
-
-```bash
-cd d:/Projects/museo
-npm run build
-# Output in dist/ — deploy to any static host (Netlify, GitHub Pages, Vercel, etc.)
-```
-
----
-
-## Project Structure
-
-```
-d:/Projects/museo/src/
-├── components/Layout/   Header, Footer, Layout
-├── components/          SectionTitle
-├── data/content.js      All events & gallery data
-├── i18n/                i18next config + it.json + en.json
-├── pages/               Home, Museum, Around, Events, Gallery, Contact
-└── styles/global.css    Full design system (colors, typography, layout)
-```
-
-## What to Update Later
-
-- `src/data/content.js` — add/edit events
-- `src/i18n/locales/it.json` & `en.json` — change any text
-- `public/images/` — add your own photos and update `src` references in pages
-- `src/pages/Gallery.jsx` — the `GALLERY_ITEMS` array to manage gallery photos
+- **Esito del Build di Produzione (`npm run build`)**: 
+  - `✓ built in 4.49s` senza alcun errore di compilazione o di sintassi.

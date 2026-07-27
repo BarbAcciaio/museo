@@ -2,6 +2,8 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Layout from './components/Layout/Layout'
 import Home from './pages/Home'
 import Museum from './pages/Museum'
+import PianificaVisita from './pages/PianificaVisita'
+import Prenotazioni from './pages/Prenotazioni'
 import Around from './pages/Around'
 import Gallery from './pages/Gallery'
 import Events from './pages/Events'
@@ -15,6 +17,8 @@ function App() {
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
           <Route path="museo" element={<Museum />} />
+          <Route path="pianifica-visita" element={<PianificaVisita />} />
+          <Route path="prenotazioni" element={<Prenotazioni />} />
           <Route path="museo-e-dintorni" element={<Around />} />
           <Route path="galleria" element={<Gallery />} />
           <Route path="eventi" element={<Events />} />

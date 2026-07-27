@@ -3,12 +3,11 @@ import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet'
 import L from 'leaflet'
-import { ChevronDown, Clock, Star, Users, ArrowRight, Phone, Mail } from 'lucide-react'
+import { ChevronDown, Clock, Star, Users, ArrowRight, Phone, Mail, Sparkles, CalendarCheck } from 'lucide-react'
 import SectionTitle from '../components/SectionTitle'
 import { EVENTS } from '../data/content'
 import './Home.css'
 
-// Fix leaflet default marker icon
 delete L.Icon.Default.prototype._getIconUrl
 L.Icon.Default.mergeOptions({
   iconRetinaUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png',
@@ -67,8 +66,10 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.65 }}
           >
-            <Link to="/contatti" className="btn btn-gold">{t('hero.cta_visit')}</Link>
-            <Link to="/museo" className="btn btn-ghost">{t('hero.cta_discover')}</Link>
+            <Link to="/pianifica-visita" className="btn btn-gold">{t('hero.cta_visit')}</Link>
+            <Link to="/prenotazioni" className="btn btn-ghost">
+              <CalendarCheck size={16} /> {t('common.book_visit')}
+            </Link>
           </motion.div>
         </div>
 
@@ -142,10 +143,34 @@ export default function Home() {
             <span className="text-label">{t('home.about_label')}</span>
             <h2 className="text-h2 mt-md">{t('home.about_title')}</h2>
             <p className="text-lead mt-lg">{t('home.about_text')}</p>
-            <Link to="/museo" className="btn btn-primary mt-xl">
-              {t('home.about_cta')} <ArrowRight size={16} />
-            </Link>
+            <div className="mt-xl flex-gap">
+              <Link to="/museo" className="btn btn-primary">
+                {t('home.about_cta')} <ArrowRight size={16} />
+              </Link>
+              <Link to="/pianifica-visita" className="btn btn-secondary">
+                {t('nav.plan')}
+              </Link>
+            </div>
           </motion.div>
+        </div>
+      </section>
+
+      {/* ── MINERVA MEDICA FEATURE ── */}
+      <section className="section section--olive minerva-home-section">
+        <div className="container minerva-home-inner">
+          <div className="minerva-home-text">
+            <span className="text-label text-label--gold"><Sparkles size={14} /> Montefoscoli & il Neoclassicismo</span>
+            <h2 className="text-h2 mt-md text-white">{t('home.minerva_title')}</h2>
+            <p className="mt-lg text-lead-light">{t('home.minerva_desc')}</p>
+            <Link to="/museo-e-dintorni" className="btn btn-gold mt-xl">
+              Scopri il Tempio e il Territorio <ArrowRight size={16} />
+            </Link>
+          </div>
+          <div className="minerva-home-card">
+            <div className="minerva-card-badge">1823</div>
+            <h3>Tempio di Minerva Medica</h3>
+            <p>Monumento neoclassico commissionato da Andrea Vaccà Berlinghieri. Luogo dal fascino unico immerso nella natura.</p>
+          </div>
         </div>
       </section>
 
@@ -174,7 +199,9 @@ export default function Home() {
                     <div className="hours-day"><strong>{t('home.hours_weekdays')}:</strong> {t('home.hours_by_reservation')}</div>
                   </div>
                 </div>
-                <p className="hours-note">⚠ {t('home.hours_last_entry')}</p>
+                <Link to="/pianifica-visita" className="btn btn-secondary mt-md" style={{width:'100%', justifyContent:'center'}}>
+                  {t('nav.plan')} <ArrowRight size={15} />
+                </Link>
               </div>
             </motion.div>
 
@@ -194,7 +221,7 @@ export default function Home() {
                     <Mail size={15} /><span>museoccm@gmail.com</span>
                   </a>
                 </div>
-                <Link to="/contatti" className="btn btn-primary mt-lg" style={{width:'100%', justifyContent:'center'}}>
+                <Link to="/prenotazioni" className="btn btn-primary mt-lg" style={{width:'100%', justifyContent:'center'}}>
                   {t('common.book_visit')}
                 </Link>
               </div>
@@ -238,10 +265,10 @@ export default function Home() {
                 <div className="event-preview-card__icon">{ev.icon}</div>
                 <div className="event-preview-card__year">{ev.year}</div>
                 <h3 className="event-preview-card__title">
-                  {lang === 'en' ? ev.titleEn : ev.titleIt}
+                  {lang === 'en' ? ev.titleEn : (lang === 'de' ? ev.titleEn : ev.titleIt)}
                 </h3>
                 <p className="event-preview-card__desc">
-                  {lang === 'en' ? ev.descEn : ev.descIt}
+                  {lang === 'en' ? ev.descEn : (lang === 'de' ? ev.descEn : ev.descIt)}
                 </p>
               </motion.div>
             ))}

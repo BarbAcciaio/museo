@@ -1,0 +1,215 @@
+.page-hero--plan {
+  background-image: url('https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2018/05/montefoscoli.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.plan-free-banner {
+  background: var(--color-olive);
+  color: var(--color-white);
+  padding: var(--space-xl) 0;
+  border-bottom: 3px solid var(--color-gold);
+}
+
+.plan-free-banner__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xl);
+}
+
+.plan-free-banner__badge {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  color: var(--color-gold);
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.plan-free-banner__desc {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.85);
+  max-width: 600px;
+}
+
+/* Hours Cards */
+.plan-hours-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+}
+
+.plan-card {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  border-top: 4px solid var(--color-terracotta);
+}
+
+.plan-card--winter {
+  border-top-color: #1565C0;
+}
+
+.plan-card__header {
+  padding: var(--space-lg) var(--space-xl);
+  background: var(--color-cream);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.plan-card__tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  background: #FFF3E0;
+  color: #E65100;
+}
+
+.plan-card__tag--winter {
+  background: #E3F2FD;
+  color: #1565C0;
+}
+
+.plan-card__header h3 {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+}
+
+.plan-card__body {
+  padding: var(--space-xl);
+}
+
+.plan-hour-row {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.925rem;
+}
+
+.plan-card__note {
+  margin-top: var(--space-md);
+  font-size: 0.825rem;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Logistics Cards */
+.plan-logistics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-xl);
+}
+
+.plan-logistics-card {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base);
+}
+
+.plan-logistics-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.plan-logistics-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background: var(--color-cream);
+  color: var(--color-terracotta);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-md);
+}
+
+.plan-logistics-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  margin-bottom: var(--space-sm);
+}
+
+.plan-logistics-card p {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* FAQ Accordion */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.faq-item {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.faq-question {
+  width: 100%;
+  padding: var(--space-lg) var(--space-xl);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-olive);
+  text-align: left;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.faq-question span {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.faq-question svg {
+  color: var(--color-terracotta);
+}
+
+.faq-arrow {
+  transition: transform var(--transition-base);
+}
+
+.faq-item--open .faq-arrow {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 0 var(--space-xl) var(--space-lg) calc(var(--space-xl) + 26px);
+  font-size: 0.925rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 1024px) {
+  .plan-logistics-grid { grid-template-columns: repeat(2, 1fr); }
+  .plan-hours-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .plan-free-banner__inner { flex-direction: column; text-align: center; }
+  .plan-logistics-grid { grid-template-columns: 1fr; }
+}
