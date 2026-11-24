@@ -1,0 +1,29 @@
+{
+  "name": "museo/montefoscoli-backend",
+  "description": "PHP backend for the Museo della Civiltà Contadina di Montefoscoli website",
+  "type": "project",
+  "require": {
+    "php": ">=8.5",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^12.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "Museo\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Museo\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}

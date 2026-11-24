@@ -1,0 +1,85 @@
+name: museo
+
+services:
+  php:
+    build:
+      context: ..
+      dockerfile: devops/docker/php/Dockerfile
+      target: web
+    ports:
+      - "127.0.0.1:8080:80"
+    environment:
+      APP_ENV: local
+      LOCAL_ADMIN_EMAIL: admin@museo.local
+      LOCAL_ADMIN_PASSWORD: Montefoscoli-Locale-2026!
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_NAME: museo_dev
+      DB_USER: museo
+      DB_PASSWORD: museo_local_password
+    volumes:
+      - ../backend:/var/www/html
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["sh", "-c", "php bin/migrate.php && php bin/seed-local-admin.php && apache2-foreground"]
+
+  test:
+    build:
+      context: ..
+      dockerfile: devops/docker/php/Dockerfile
+      target: test
+    profiles: ["tools"]
+    environment:
+      APP_ENV: local
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_NAME: museo_dev
+      DB_USER: museo
+      DB_PASSWORD: museo_local_password
+    volumes:
+      - ../backend:/var/www/html
+    depends_on:
+      db:
+        condition: service_healthy
+
+  package-web:
+    build:
+      context: ..
+      dockerfile: devops/docker/php/Dockerfile
+      target: web
+    profiles: ["tools"]
+    ports:
+      - "127.0.0.1:8081:80"
+    environment:
+      APP_ENV: local
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_NAME: museo_dev
+      DB_USER: museo
+      DB_PASSWORD: museo_local_password
+    volumes:
+      - ../release/aruba/ftp:/var/www/html
+      - ../backend/storage/media:/var/www/html/_private/backend/storage/media
+      - ./docker/php/000-package.conf:/etc/apache2/sites-available/000-default.conf:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: museo_dev
+      MYSQL_USER: museo
+      MYSQL_PASSWORD: museo_local_password
+      MYSQL_ROOT_PASSWORD: root_local_password
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  mysql-data:

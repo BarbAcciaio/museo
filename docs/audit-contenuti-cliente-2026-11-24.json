@@ -1,0 +1,1184 @@
+{
+  "summary": {
+    "date": "2026-11-24",
+    "scope": "Fonti locali e sito compilato locale, lingua italiana; nessuna modifica applicativa o ai dati CMS",
+    "documents": 3,
+    "docBodyParagraphs": 25,
+    "descriptiveParagraphsChecked": 19,
+    "textIssues": [
+      {
+        "source": "DESCRIZIONI per SITO.docx",
+        "paragraph": 4,
+        "key": "poesia",
+        "index": 0,
+        "status": "DUPLICATO_FUORI_AREA",
+        "wrongAreas": [
+          "/museo"
+        ],
+        "renderedAreas": [
+          "/museo",
+          "/eventi/e-poesia"
+        ]
+      },
+      {
+        "source": "DESCRIZIONI per SITO.docx",
+        "paragraph": 6,
+        "key": "presepe",
+        "index": 0,
+        "status": "DUPLICATO_FUORI_AREA",
+        "wrongAreas": [
+          "/eventi/e-poesia",
+          "/museo"
+        ],
+        "renderedAreas": [
+          "/museo",
+          "/eventi/e-poesia",
+          "/eventi/un-giorno-da-presepe"
+        ]
+      },
+      {
+        "source": "Casa Museo e Museo da paura.docx",
+        "paragraph": 4,
+        "key": "paura",
+        "index": 0,
+        "status": "DUPLICATO_FUORI_AREA",
+        "wrongAreas": [
+          "/casa-museo"
+        ],
+        "renderedAreas": [
+          "/casa-museo",
+          "/eventi/un-museo-da-paura"
+        ]
+      },
+      {
+        "source": "Montefoscolibrì.docx",
+        "paragraph": 5,
+        "key": "montefoscolibri",
+        "index": 3,
+        "status": "DUPLICATO_FUORI_AREA",
+        "wrongAreas": [
+          "/eventi/concorso-letterario"
+        ],
+        "renderedAreas": [
+          "/eventi/concorso-letterario",
+          "/eventi/montefoscolibri"
+        ]
+      }
+    ],
+    "sourcePhotoCount": 34,
+    "sourcePhotoCategories": {
+      "casa": 7,
+      "museo": 26,
+      "mueo": 1
+    },
+    "frontendPhotoCount": 29,
+    "omittedPhotos": [
+      {
+        "row": 59,
+        "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1226060812.jpg",
+        "category": "casa",
+        "normalizedCategory": "casa"
+      },
+      {
+        "row": 61,
+        "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2025992320.jpg",
+        "category": "museo",
+        "normalizedCategory": "museum"
+      },
+      {
+        "row": 81,
+        "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1823016400.jpg",
+        "category": "casa",
+        "normalizedCategory": "casa"
+      },
+      {
+        "row": 83,
+        "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1738827031.jpg",
+        "category": "museo",
+        "normalizedCategory": "museum"
+      },
+      {
+        "row": 85,
+        "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1647926052.jpg",
+        "category": "museo",
+        "normalizedCategory": "museum"
+      }
+    ],
+    "embeddedScreenshots": 6,
+    "documentHeaderImageExcluded": 1,
+    "runtimePages": 11,
+    "browserErrors": [],
+    "cmsOverrideSnapshot": {
+      "home-hero": {
+        "id": "home-hero",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "home-introduzione": {
+        "id": "home-introduzione",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "museo-storia": {
+        "id": "museo-storia",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "casa-museo": {
+        "id": "casa-museo",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "galleria": {
+        "id": "galleria",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "contatti": {
+        "id": "contatti",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "iniziativa-concorso-letterario": {
+        "id": "iniziativa-concorso-letterario",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "iniziativa-montefoscolibri": {
+        "id": "iniziativa-montefoscolibri",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "iniziativa-e-poesia": {
+        "id": "iniziativa-e-poesia",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "iniziativa-un-museo-da-paura": {
+        "id": "iniziativa-un-museo-da-paura",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "iniziativa-museo-sotto-un-altra-luce": {
+        "id": "iniziativa-museo-sotto-un-altra-luce",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "iniziativa-un-giorno-da-presepe": {
+        "id": "iniziativa-un-giorno-da-presepe",
+        "status": 404,
+        "response": {
+          "data": null,
+          "error": {
+            "code": "not_found",
+            "message": "Contenuto non trovato."
+          }
+        }
+      },
+      "events?locale=it": {
+        "id": "events?locale=it",
+        "status": 200,
+        "response": {
+          "data": [],
+          "error": null
+        }
+      },
+      "media-collections/home-carousel?locale=it": {
+        "id": "media-collections/home-carousel?locale=it",
+        "status": 200,
+        "response": {
+          "data": {
+            "mode": "fallback",
+            "items": []
+          },
+          "error": null
+        }
+      },
+      "media-collections/public-gallery?locale=it": {
+        "id": "media-collections/public-gallery?locale=it",
+        "status": 200,
+        "response": {
+          "data": {
+            "mode": "fallback",
+            "items": []
+          },
+          "error": null
+        }
+      },
+      "site-settings?locale=it": {
+        "id": "site-settings?locale=it",
+        "status": 200,
+        "response": {
+          "data": null,
+          "error": null
+        }
+      }
+    },
+    "limitations": [
+      "Nessuna approvazione editoriale o verifica diritti",
+      "Nessuna associazione evento/foto fornita nei materiali",
+      "Disponibilità HTTP dei34URL non verificata",
+      "Nessun audit completo delle traduzioni EN/DE: struttura condivisa contiene gli stessi errori di collocazione",
+      "Nessuna correzione applicativa eseguita in questa attività di verifica"
+    ],
+    "descriptiveParagraphsAvailableInCorrectArea": 19
+  },
+  "entries": [
+    {
+      "tipo": "testo",
+      "fonte": "DESCRIZIONI per SITO.docx",
+      "riferimento": "P2",
+      "contenuto": "Nascita del Museo / associazione e missione",
+      "area_attesa": "/; /museo",
+      "uso_attuale": "/; /museo",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Presenza nel browser: /, /museo."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "DESCRIZIONI per SITO.docx",
+      "riferimento": "P4",
+      "contenuto": "…e Poesia",
+      "area_attesa": "/eventi/e-poesia",
+      "uso_attuale": "/eventi/e-poesia; /museo",
+      "esito": "DUPLICATO_FUORI_AREA",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Presente anche fuori area: /museo. Presenza nel browser: /museo, /eventi/e-poesia."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "DESCRIZIONI per SITO.docx",
+      "riferimento": "P6",
+      "contenuto": "Un giorno da presepe",
+      "area_attesa": "/eventi/un-giorno-da-presepe",
+      "uso_attuale": "/eventi/e-poesia; /eventi/un-giorno-da-presepe; /museo",
+      "esito": "DUPLICATO_FUORI_AREA",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Presente anche fuori area: /eventi/e-poesia, /museo. Presenza nel browser: /museo, /eventi/e-poesia, /eventi/un-giorno-da-presepe."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Casa Museo e Museo da paura.docx",
+      "riferimento": "P2",
+      "contenuto": "Storia della Casa Museo",
+      "area_attesa": "/casa-museo",
+      "uso_attuale": "/casa-museo",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Presenza nel browser: /casa-museo."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Casa Museo e Museo da paura.docx",
+      "riferimento": "P4",
+      "contenuto": "Un museo da paura",
+      "area_attesa": "/eventi/un-museo-da-paura",
+      "uso_attuale": "/casa-museo; /eventi/un-museo-da-paura",
+      "esito": "DUPLICATO_FUORI_AREA",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Presente anche fuori area: /casa-museo. Presenza nel browser: /casa-museo, /eventi/un-museo-da-paura."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P2",
+      "contenuto": "Montefoscolibrì, paragrafo 2",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Paragrafo breve: provenienza valutata sulla chiave dati, non sulla sola occorrenza lessicale."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P3",
+      "contenuto": "Montefoscolibrì, paragrafo 3",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Paragrafo breve: provenienza valutata sulla chiave dati, non sulla sola occorrenza lessicale."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P4",
+      "contenuto": "Montefoscolibrì, paragrafo 4",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Paragrafo breve: provenienza valutata sulla chiave dati, non sulla sola occorrenza lessicale."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P5",
+      "contenuto": "Montefoscolibrì, paragrafo 5",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/concorso-letterario; /eventi/montefoscolibri",
+      "esito": "DUPLICATO_FUORI_AREA",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Presente anche fuori area: /eventi/concorso-letterario. Presenza nel browser: /eventi/concorso-letterario, /eventi/montefoscolibri."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P6",
+      "contenuto": "Montefoscolibrì, paragrafo 6",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Paragrafo breve: provenienza valutata sulla chiave dati, non sulla sola occorrenza lessicale."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P7",
+      "contenuto": "Montefoscolibrì, paragrafo 7",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Presenza nel browser: /eventi/montefoscolibri."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P8",
+      "contenuto": "Montefoscolibrì, paragrafo 8",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Presenza nel browser: /eventi/montefoscolibri."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P9",
+      "contenuto": "Montefoscolibrì, paragrafo 9",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Paragrafo breve: provenienza valutata sulla chiave dati, non sulla sola occorrenza lessicale."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P10",
+      "contenuto": "Montefoscolibrì, paragrafo 10",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Paragrafo breve: provenienza valutata sulla chiave dati, non sulla sola occorrenza lessicale."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P11",
+      "contenuto": "Montefoscolibrì, paragrafo 11",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Paragrafo breve: provenienza valutata sulla chiave dati, non sulla sola occorrenza lessicale."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P12",
+      "contenuto": "Montefoscolibrì, paragrafo 12",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Presenza nel browser: /eventi/montefoscolibri."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P13",
+      "contenuto": "Montefoscolibrì, paragrafo 13",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Paragrafo breve: provenienza valutata sulla chiave dati, non sulla sola occorrenza lessicale."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P14",
+      "contenuto": "Montefoscolibrì, paragrafo 14",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Presenza nel browser: /eventi/montefoscolibri."
+    },
+    {
+      "tipo": "testo",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P15",
+      "contenuto": "Montefoscolibrì, paragrafo 15",
+      "area_attesa": "/eventi/montefoscolibri",
+      "uso_attuale": "/eventi/montefoscolibri",
+      "esito": "CORRETTO",
+      "nota": "Confronto esatto, normalizzati solo Unicode e spazi. Presenza nel browser: /eventi/montefoscolibri."
+    },
+    {
+      "tipo": "titolo_documento",
+      "fonte": "DESCRIZIONI per SITO.docx",
+      "riferimento": "P1",
+      "contenuto": "NASCITA",
+      "area_attesa": "Titolo della propria sezione",
+      "uso_attuale": "Titoli UI equivalenti/abbreviati; alcuni titoli sono stati inglobati anche in blocchi sbagliati",
+      "esito": "RIFERIMENTO_DI_SEZIONE",
+      "nota": "Il titolo delimita i paragrafi seguenti; non autorizza a copiare il resto del documento in un’altra area."
+    },
+    {
+      "tipo": "titolo_documento",
+      "fonte": "DESCRIZIONI per SITO.docx",
+      "riferimento": "P3",
+      "contenuto": "…e Poesia",
+      "area_attesa": "Titolo della propria sezione",
+      "uso_attuale": "Titoli UI equivalenti/abbreviati; alcuni titoli sono stati inglobati anche in blocchi sbagliati",
+      "esito": "RIFERIMENTO_DI_SEZIONE",
+      "nota": "Il titolo delimita i paragrafi seguenti; non autorizza a copiare il resto del documento in un’altra area."
+    },
+    {
+      "tipo": "titolo_documento",
+      "fonte": "DESCRIZIONI per SITO.docx",
+      "riferimento": "P5",
+      "contenuto": "UN GIORNO DA PRESEPE",
+      "area_attesa": "Titolo della propria sezione",
+      "uso_attuale": "Titoli UI equivalenti/abbreviati; alcuni titoli sono stati inglobati anche in blocchi sbagliati",
+      "esito": "RIFERIMENTO_DI_SEZIONE",
+      "nota": "Il titolo delimita i paragrafi seguenti; non autorizza a copiare il resto del documento in un’altra area."
+    },
+    {
+      "tipo": "titolo_documento",
+      "fonte": "Casa Museo e Museo da paura.docx",
+      "riferimento": "P1",
+      "contenuto": "CASA MUSEO VACCA’ BERLINGHIERI",
+      "area_attesa": "Titolo della propria sezione",
+      "uso_attuale": "Titoli UI equivalenti/abbreviati; alcuni titoli sono stati inglobati anche in blocchi sbagliati",
+      "esito": "RIFERIMENTO_DI_SEZIONE",
+      "nota": "Il titolo delimita i paragrafi seguenti; non autorizza a copiare il resto del documento in un’altra area."
+    },
+    {
+      "tipo": "titolo_documento",
+      "fonte": "Casa Museo e Museo da paura.docx",
+      "riferimento": "P3",
+      "contenuto": "UN MUSEO DA PAURA",
+      "area_attesa": "Titolo della propria sezione",
+      "uso_attuale": "Titoli UI equivalenti/abbreviati; alcuni titoli sono stati inglobati anche in blocchi sbagliati",
+      "esito": "RIFERIMENTO_DI_SEZIONE",
+      "nota": "Il titolo delimita i paragrafi seguenti; non autorizza a copiare il resto del documento in un’altra area."
+    },
+    {
+      "tipo": "titolo_documento",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "P1",
+      "contenuto": "Montefoscolibrì: come nasce un festival letterario",
+      "area_attesa": "Titolo della propria sezione",
+      "uso_attuale": "Titoli UI equivalenti/abbreviati; alcuni titoli sono stati inglobati anche in blocchi sbagliati",
+      "esito": "RIFERIMENTO_DI_SEZIONE",
+      "nota": "Il titolo delimita i paragrafi seguenti; non autorizza a copiare il resto del documento in un’altra area."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R59:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1226060812.jpg",
+      "area_attesa": "Casa Museo / galleria generale",
+      "uso_attuale": "Non presente",
+      "esito": "OMESSA",
+      "nota": "Categoria esplicita nel foglio: casa. URL presente in collegamento ipertestuale: non estratto nel repertorio attuale."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R61:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2025992320.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "Non presente",
+      "esito": "OMESSA",
+      "nota": "Categoria esplicita nel foglio: museo. URL presente in collegamento ipertestuale: non estratto nel repertorio attuale."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R63:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1889452088.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/; /museo; /galleria; /eventi/concorso-letterario; carousel Home (selezione configurata di fallback)",
+      "esito": "ASSOCIAZIONE_EVENTO_NON_DOCUMENTATA",
+      "nota": "Categoria esplicita nel foglio: museo. Foto generale attribuita a un evento dall’indice, non da un’indicazione del cliente."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R65:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2006950140.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; /eventi/montefoscolibri; carousel Home (selezione configurata di fallback)",
+      "esito": "ASSOCIAZIONE_EVENTO_NON_DOCUMENTATA",
+      "nota": "Categoria esplicita nel foglio: museo. Foto generale attribuita a un evento dall’indice, non da un’indicazione del cliente."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R67:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2087678885.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; /eventi/e-poesia; carousel Home (selezione configurata di fallback)",
+      "esito": "ASSOCIAZIONE_EVENTO_NON_DOCUMENTATA",
+      "nota": "Categoria esplicita nel foglio: museo. Foto generale attribuita a un evento dall’indice, non da un’indicazione del cliente."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R69:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1941893224.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; /eventi/un-museo-da-paura; carousel Home (selezione configurata di fallback)",
+      "esito": "ASSOCIAZIONE_EVENTO_NON_DOCUMENTATA",
+      "nota": "Categoria esplicita nel foglio: museo. Foto generale attribuita a un evento dall’indice, non da un’indicazione del cliente."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R71:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1876894164.jpg",
+      "area_attesa": "Casa Museo / galleria generale",
+      "uso_attuale": "/casa-museo; /galleria",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: casa."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R73:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1857045544-1.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; /eventi/museo-sotto-un-altra-luce; carousel Home (selezione configurata di fallback)",
+      "esito": "ASSOCIAZIONE_EVENTO_NON_DOCUMENTATA",
+      "nota": "Categoria esplicita nel foglio: museo. Foto generale attribuita a un evento dall’indice, non da un’indicazione del cliente."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R75:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1848175110.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; /eventi/un-giorno-da-presepe; carousel Home (selezione configurata di fallback)",
+      "esito": "ASSOCIAZIONE_EVENTO_NON_DOCUMENTATA",
+      "nota": "Categoria esplicita nel foglio: museo. Foto generale attribuita a un evento dall’indice, non da un’indicazione del cliente."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R77:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1793015185.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R79:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1818738624.jpg",
+      "area_attesa": "Casa Museo / galleria generale",
+      "uso_attuale": "/galleria",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: casa."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R81:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1823016400.jpg",
+      "area_attesa": "Casa Museo / galleria generale",
+      "uso_attuale": "Non presente",
+      "esito": "OMESSA",
+      "nota": "Categoria esplicita nel foglio: casa. URL presente in collegamento ipertestuale: non estratto nel repertorio attuale."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R83:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1738827031.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "Non presente",
+      "esito": "OMESSA",
+      "nota": "Categoria esplicita nel foglio: museo. URL presente in collegamento ipertestuale: non estratto nel repertorio attuale."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R85:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1647926052.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "Non presente",
+      "esito": "OMESSA",
+      "nota": "Categoria esplicita nel foglio: museo. URL presente in collegamento ipertestuale: non estratto nel repertorio attuale."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R87:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1560564221-1.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R89:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1214170237.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R91:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1147205863-1.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R93:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1726742513.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R95:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1625849519.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R97:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1543071866.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R99:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1189736553.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R101:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1297914841.jpg",
+      "area_attesa": "Casa Museo / galleria generale",
+      "uso_attuale": "/galleria",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: casa."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R103:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1130157496-1.jpg",
+      "area_attesa": "Casa Museo / galleria generale",
+      "uso_attuale": "/galleria",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: casa."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R105:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1742910767.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R107:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1668313453.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R109:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1406857213.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R111:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1264098756.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R113:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1177644616.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: mueo. Refuso normalizzato a museum nel codice."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R115:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1092830580-1.jpg",
+      "area_attesa": "Casa Museo / galleria generale",
+      "uso_attuale": "/galleria",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: casa."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R117:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1773488409.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R119:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1703924090.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R121:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1620659934-1.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R123:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1250776894-1.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "foto",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R125:A/N",
+      "contenuto": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1150224662.jpg",
+      "area_attesa": "Museo / galleria generale; nessuna associazione a uno specifico evento",
+      "uso_attuale": "/galleria; carousel Home (selezione configurata di fallback)",
+      "esito": "CATEGORIA_COERENTE",
+      "nota": "Categoria esplicita nel foglio: museo."
+    },
+    {
+      "tipo": "sfondo",
+      "fonte": "CSS del frontend",
+      "riferimento": "/museo",
+      "contenuto": "url(\"https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2018/05/museo3.jpg\")",
+      "area_attesa": "Asset verificabile per la sezione e gestibile dalla libreria",
+      "uso_attuale": "page-hero page-hero--museum",
+      "esito": "FUORI_REPERTORIO",
+      "nota": "URL storico non presente nei 34 riferimenti fotografici; gli screenshot non forniscono questa associazione URL/area."
+    },
+    {
+      "tipo": "sfondo",
+      "fonte": "CSS del frontend",
+      "riferimento": "/casa-museo",
+      "contenuto": "url(\"https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2018/05/museo3.jpg\")",
+      "area_attesa": "Asset verificabile per la sezione e gestibile dalla libreria",
+      "uso_attuale": "page-hero page-hero--museum",
+      "esito": "FUORI_REPERTORIO",
+      "nota": "URL storico non presente nei 34 riferimenti fotografici; gli screenshot non forniscono questa associazione URL/area."
+    },
+    {
+      "tipo": "sfondo",
+      "fonte": "CSS del frontend",
+      "riferimento": "/galleria",
+      "contenuto": "url(\"https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2018/05/museo4.jpg\")",
+      "area_attesa": "Asset verificabile per la sezione e gestibile dalla libreria",
+      "uso_attuale": "page-hero page-hero--gallery",
+      "esito": "FUORI_REPERTORIO",
+      "nota": "URL storico non presente nei 34 riferimenti fotografici; gli screenshot non forniscono questa associazione URL/area."
+    },
+    {
+      "tipo": "sfondo",
+      "fonte": "CSS del frontend",
+      "riferimento": "/contatti",
+      "contenuto": "url(\"https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2018/05/montefoscoli.jpg\")",
+      "area_attesa": "Asset verificabile per la sezione e gestibile dalla libreria",
+      "uso_attuale": "page-hero page-hero--contact",
+      "esito": "FUORI_REPERTORIO",
+      "nota": "URL storico non presente nei 34 riferimenti fotografici; gli screenshot non forniscono questa associazione URL/area."
+    },
+    {
+      "tipo": "assegnazione_immagine_evento",
+      "fonte": "frontend/src/pages/EventDetail.jsx",
+      "riferimento": "archive[index % archive.length]",
+      "contenuto": "/eventi/concorso-letterario",
+      "area_attesa": "Solo foto attribuita al relativo evento da fonti o amministratore",
+      "uso_attuale": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1889452088.jpg",
+      "esito": "NON_DOCUMENTATA",
+      "nota": "L’ordine delle foto Museo determina la copertina: nel foglio non esiste una corrispondenza evento/foto."
+    },
+    {
+      "tipo": "assegnazione_immagine_evento",
+      "fonte": "frontend/src/pages/EventDetail.jsx",
+      "riferimento": "archive[index % archive.length]",
+      "contenuto": "/eventi/montefoscolibri",
+      "area_attesa": "Solo foto attribuita al relativo evento da fonti o amministratore",
+      "uso_attuale": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2006950140.jpg",
+      "esito": "NON_DOCUMENTATA",
+      "nota": "L’ordine delle foto Museo determina la copertina: nel foglio non esiste una corrispondenza evento/foto."
+    },
+    {
+      "tipo": "assegnazione_immagine_evento",
+      "fonte": "frontend/src/pages/EventDetail.jsx",
+      "riferimento": "archive[index % archive.length]",
+      "contenuto": "/eventi/e-poesia",
+      "area_attesa": "Solo foto attribuita al relativo evento da fonti o amministratore",
+      "uso_attuale": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2087678885.jpg",
+      "esito": "NON_DOCUMENTATA",
+      "nota": "L’ordine delle foto Museo determina la copertina: nel foglio non esiste una corrispondenza evento/foto."
+    },
+    {
+      "tipo": "assegnazione_immagine_evento",
+      "fonte": "frontend/src/pages/EventDetail.jsx",
+      "riferimento": "archive[index % archive.length]",
+      "contenuto": "/eventi/un-museo-da-paura",
+      "area_attesa": "Solo foto attribuita al relativo evento da fonti o amministratore",
+      "uso_attuale": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1941893224.jpg",
+      "esito": "NON_DOCUMENTATA",
+      "nota": "L’ordine delle foto Museo determina la copertina: nel foglio non esiste una corrispondenza evento/foto."
+    },
+    {
+      "tipo": "assegnazione_immagine_evento",
+      "fonte": "frontend/src/pages/EventDetail.jsx",
+      "riferimento": "archive[index % archive.length]",
+      "contenuto": "/eventi/museo-sotto-un-altra-luce",
+      "area_attesa": "Solo foto attribuita al relativo evento da fonti o amministratore",
+      "uso_attuale": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1857045544-1.jpg",
+      "esito": "NON_DOCUMENTATA",
+      "nota": "L’ordine delle foto Museo determina la copertina: nel foglio non esiste una corrispondenza evento/foto."
+    },
+    {
+      "tipo": "assegnazione_immagine_evento",
+      "fonte": "frontend/src/pages/EventDetail.jsx",
+      "riferimento": "archive[index % archive.length]",
+      "contenuto": "/eventi/un-giorno-da-presepe",
+      "area_attesa": "Solo foto attribuita al relativo evento da fonti o amministratore",
+      "uso_attuale": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1848175110.jpg",
+      "esito": "NON_DOCUMENTATA",
+      "nota": "L’ordine delle foto Museo determina la copertina: nel foglio non esiste una corrispondenza evento/foto."
+    },
+    {
+      "tipo": "screenshot",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "media/image1.png",
+      "contenuto": "Home precedente",
+      "area_attesa": "Riferimento visivo/editoriale delle modifiche, non foto da esporre",
+      "uso_attuale": "Esaminato visivamente",
+      "esito": "CLASSIFICATO",
+      "nota": "Stesse sei immagini presenti nelle tre copie ODS e nel file XLSX (confronto SHA-256). Non importare le schermate come fotografie."
+    },
+    {
+      "tipo": "screenshot",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "media/image2.png",
+      "contenuto": "Pagina Museo precedente",
+      "area_attesa": "Riferimento visivo/editoriale delle modifiche, non foto da esporre",
+      "uso_attuale": "Esaminato visivamente",
+      "esito": "CLASSIFICATO",
+      "nota": "Stesse sei immagini presenti nelle tre copie ODS e nel file XLSX (confronto SHA-256). Non importare le schermate come fotografie."
+    },
+    {
+      "tipo": "screenshot",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "media/image3.png",
+      "contenuto": "Museo e dintorni precedente, da sostituire con Casa Museo",
+      "area_attesa": "Riferimento visivo/editoriale delle modifiche, non foto da esporre",
+      "uso_attuale": "Esaminato visivamente",
+      "esito": "CLASSIFICATO",
+      "nota": "Stesse sei immagini presenti nelle tre copie ODS e nel file XLSX (confronto SHA-256). Non importare le schermate come fotografie."
+    },
+    {
+      "tipo": "screenshot",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "media/image4.png",
+      "contenuto": "Galleria precedente",
+      "area_attesa": "Riferimento visivo/editoriale delle modifiche, non foto da esporre",
+      "uso_attuale": "Esaminato visivamente",
+      "esito": "CLASSIFICATO",
+      "nota": "Stesse sei immagini presenti nelle tre copie ODS e nel file XLSX (confronto SHA-256). Non importare le schermate come fotografie."
+    },
+    {
+      "tipo": "screenshot",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "media/image5.png",
+      "contenuto": "Elenco Eventi precedente, con esempi datati",
+      "area_attesa": "Riferimento visivo/editoriale delle modifiche, non foto da esporre",
+      "uso_attuale": "Esaminato visivamente",
+      "esito": "CLASSIFICATO",
+      "nota": "Stesse sei immagini presenti nelle tre copie ODS e nel file XLSX (confronto SHA-256). Non importare le schermate come fotografie."
+    },
+    {
+      "tipo": "screenshot",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "media/image6.png",
+      "contenuto": "Contatti precedenti, orari e recapiti",
+      "area_attesa": "Riferimento visivo/editoriale delle modifiche, non foto da esporre",
+      "uso_attuale": "Esaminato visivamente",
+      "esito": "CLASSIFICATO",
+      "nota": "Stesse sei immagini presenti nelle tre copie ODS e nel file XLSX (confronto SHA-256). Non importare le schermate come fotografie."
+    },
+    {
+      "tipo": "immagine_header_documento",
+      "fonte": "Montefoscolibrì.docx",
+      "riferimento": "word/media/image2.png",
+      "contenuto": "Gruppo Banco BPM - Uso Interno",
+      "area_attesa": "Nessuna area del sito: elemento dell’intestazione del documento",
+      "uso_attuale": "Non pubblicata",
+      "esito": "ESCLUSIONE_CORRETTA",
+      "nota": "Esaminata visivamente e localizzata nelle tre intestazioni Word. Non è una foto del festival."
+    },
+    {
+      "tipo": "titolo_home",
+      "fonte": "nuovo sito (1).ods / nuovo sito.xlsx",
+      "riferimento": "ODS Foglio1!R4 / XLSX D6",
+      "contenuto": "Casa Museo di Andrea Vaccà Berlinghieri vs Casa Museo Vaccà Berlinghieri",
+      "area_attesa": "Denominazione da riconciliare fra versioni",
+      "uso_attuale": "Il titolo attuale usa la versione XLSX",
+      "esito": "DISCREPANZA_TRA_FONTI",
+      "nota": "I fogli concordano sulle aree, non sulla presenza di “di Andrea” nel titolo. Non correggere arbitrariamente la denominazione."
+    },
+    {
+      "tipo": "contenuto_mancante",
+      "fonte": "DOCX e fogli",
+      "riferimento": "Concorso letterario",
+      "contenuto": "Descrizione autonoma Concorso letterario",
+      "area_attesa": "Testo specifico del Concorso",
+      "uso_attuale": "Frase sull’origine di Montefoscolibrì",
+      "esito": "ATTRIBUZIONE_ERRATA",
+      "nota": "Il riferimento al Concorso in Montefoscolibrì non equivale alla sua descrizione. Lo screenshot riporta esempi storici ma non un testo completo generale."
+    },
+    {
+      "tipo": "contenuto_mancante",
+      "fonte": "DOCX e fogli",
+      "riferimento": "Un museo sotto un’altra luce",
+      "contenuto": "Descrizione evento",
+      "area_attesa": "Testo specifico del relativo evento",
+      "uso_attuale": "Nessuna descrizione",
+      "esito": "NON_FORNITO",
+      "nota": "Mantenere la lacuna esplicita; non riutilizzare testi di altri eventi."
+    },
+    {
+      "tipo": "orari_contatti",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "media/image6.png",
+      "contenuto": "Orari, email, telefono e indirizzo",
+      "area_attesa": "Contatti",
+      "uso_attuale": "Contatti e informazioni condivise",
+      "esito": "COERENTE_CON_SCREENSHOT",
+      "nota": "Confrontati visivamente: estivo10:30–12:30/15:30–19:30; invernale10–12/15–18; ultimo ingresso30min; feriali su prenotazione; museoccm@gmail.com;3200291217;Via Andrea Vaccà49. Conferma attualità non eseguita."
+    },
+    {
+      "tipo": "social",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Foglio1!R53",
+      "contenuto": "Collegamenti Facebook e Instagram",
+      "area_attesa": "Contatti",
+      "uso_attuale": "Link presenti",
+      "esito": "REQUISITO_PRESENTE_PROFILI_NON_DOCUMENTATI",
+      "nota": "Il foglio chiede i link, senza specificare gli URL ufficiali; identità dei profili non certificata da questo audit."
+    },
+    {
+      "tipo": "rimozione_richiesta",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Istruzioni pagina",
+      "contenuto": "Richiesta prenotazione e blocchi Home rimossi",
+      "area_attesa": "/prenotazioni",
+      "uso_attuale": "Codice attuale coerente",
+      "esito": "COERENTE",
+      "nota": "Confronto rotte e markup; i vecchi file sorgente non equivalgono a pagine pubblicate."
+    },
+    {
+      "tipo": "rimozione_richiesta",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Istruzioni pagina",
+      "contenuto": "Pagina non pubblica; sostituita dalla Casa Museo",
+      "area_attesa": "/museo-e-dintorni",
+      "uso_attuale": "Codice attuale coerente",
+      "esito": "COERENTE",
+      "nota": "Confronto rotte e markup; i vecchi file sorgente non equivalgono a pagine pubblicate."
+    },
+    {
+      "tipo": "rimozione_richiesta",
+      "fonte": "nuovo sito (1).ods",
+      "riferimento": "Istruzioni pagina",
+      "contenuto": "Sezione scuole e proposte didattiche rimossa",
+      "area_attesa": "/contatti",
+      "uso_attuale": "Codice attuale coerente",
+      "esito": "COERENTE",
+      "nota": "Confronto rotte e markup; i vecchi file sorgente non equivalgono a pagine pubblicate."
+    },
+    {
+      "tipo": "modello_eventi",
+      "fonte": "Utente,24 novembre2026",
+      "riferimento": "Istruzione successiva ai fogli",
+      "contenuto": "Elenco Eventi ricercabile e amministrabile",
+      "area_attesa": "/eventi",
+      "uso_attuale": "Dropdown fisso e redirect Galleria",
+      "esito": "REQUISITO_SUPERATO_DALL_UTENTE",
+      "nota": "L’istruzione più recente dell’utente prevale sul vecchio dropdown del foglio; adeguamento ancora aperto."
+    },
+    {
+      "tipo": "riuso_testo",
+      "fonte": "DESCRIZIONI per SITO.docx",
+      "riferimento": "P2, Nascita",
+      "contenuto": "Stesso testo in Home e Museo",
+      "area_attesa": "Storia/associazione/missione in Home e storia Museo",
+      "uso_attuale": "Paragrafo presente in entrambe le aree",
+      "esito": "COERENTE_MA_DA_DISTINGUERE_EDITORIALMENTE",
+      "nota": "La fonte fornisce un unico blocco: il riuso fra queste due aree ha una base documentale, diversamente dai testi di eventi inseriti nelle pagine Museo/Casa Museo."
+    },
+    {
+      "tipo": "logo",
+      "fonte": "Screenshot del foglio",
+      "riferimento": "Logo presente nei sei screenshot",
+      "contenuto": "Marchio originale del museo",
+      "area_attesa": "Identità del museo",
+      "uso_attuale": "Emblema SVG generico nel nuovo header",
+      "esito": "NON_DERIVATO_DAL_MARCHIO_FORNITO",
+      "nota": "Il logo negli screenshot è diverso dall’emblema del frontend. Serve il file originale o una decisione di identità visiva; non estrarre o ridisegnare arbitrariamente il marchio."
+    },
+    {
+      "tipo": "footer",
+      "fonte": "Materiali cliente / codice precedente",
+      "riferimento": "Reti e partner",
+      "contenuto": "Rete Museale Valdera, Famiglie al Museo, Piccoli Musei, Terre di Pisa",
+      "area_attesa": "Affiliazioni confermate",
+      "uso_attuale": "Link ereditati nel footer",
+      "esito": "DA_CONFERMARE",
+      "nota": "Rete Museale Valdera è menzionata nello screenshot Museo storico, il cui testo era da sostituire; gli altri legami non sono attestati dai nuovi DOCX/fogli. Non si deduce una conferma attuale."
+    },
+    {
+      "tipo": "anteprima_documento",
+      "fonte": "nuovo sito.ods",
+      "riferimento": "Thumbnails/thumbnail.png",
+      "contenuto": "Miniatura del documento ODS",
+      "area_attesa": "Nessuna area pubblica",
+      "uso_attuale": "Non pubblicata",
+      "esito": "ESCLUSIONE_CORRETTA",
+      "nota": "Anteprima del file, non asset fotografico fornito per una pagina."
+    }
+  ]
+}

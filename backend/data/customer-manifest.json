@@ -1,0 +1,576 @@
+{
+  "version": 1,
+  "photos": [
+    {
+      "id": 1,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1889452088.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 2,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2006950140.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 3,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2087678885.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 4,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1941893224.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 5,
+      "category": "casa",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1876894164.jpg",
+      "alt": "Casa Museo Vaccà Berlinghieri",
+      "alt_it": "Casa Museo Vaccà Berlinghieri",
+      "alt_en": "Vaccà Berlinghieri House Museum",
+      "alt_de": "Hausmuseum Vaccà Berlinghieri"
+    },
+    {
+      "id": 6,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1857045544-1.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 7,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1848175110.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 8,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1793015185.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 9,
+      "category": "casa",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1818738624.jpg",
+      "alt": "Casa Museo Vaccà Berlinghieri",
+      "alt_it": "Casa Museo Vaccà Berlinghieri",
+      "alt_en": "Vaccà Berlinghieri House Museum",
+      "alt_de": "Hausmuseum Vaccà Berlinghieri"
+    },
+    {
+      "id": 10,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1560564221-1.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 11,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1214170237.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 12,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1147205863-1.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 13,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1726742513.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 14,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1625849519.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 15,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1543071866.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 16,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1189736553.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 17,
+      "category": "casa",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1297914841.jpg",
+      "alt": "Casa Museo Vaccà Berlinghieri",
+      "alt_it": "Casa Museo Vaccà Berlinghieri",
+      "alt_en": "Vaccà Berlinghieri House Museum",
+      "alt_de": "Hausmuseum Vaccà Berlinghieri"
+    },
+    {
+      "id": 18,
+      "category": "casa",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1130157496-1.jpg",
+      "alt": "Casa Museo Vaccà Berlinghieri",
+      "alt_it": "Casa Museo Vaccà Berlinghieri",
+      "alt_en": "Vaccà Berlinghieri House Museum",
+      "alt_de": "Hausmuseum Vaccà Berlinghieri"
+    },
+    {
+      "id": 19,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1742910767.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 20,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1668313453.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 21,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1406857213.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 22,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1264098756.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 23,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1177644616.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 24,
+      "category": "casa",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1092830580-1.jpg",
+      "alt": "Casa Museo Vaccà Berlinghieri",
+      "alt_it": "Casa Museo Vaccà Berlinghieri",
+      "alt_en": "Vaccà Berlinghieri House Museum",
+      "alt_de": "Hausmuseum Vaccà Berlinghieri"
+    },
+    {
+      "id": 25,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1773488409.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 26,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1703924090.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 27,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1620659934-1.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 28,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1250776894-1.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 29,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1150224662.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 30,
+      "category": "casa",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1226060812.jpg",
+      "alt": "Casa Museo Vaccà Berlinghieri",
+      "alt_it": "Casa Museo Vaccà Berlinghieri",
+      "alt_en": "Vaccà Berlinghieri House Museum",
+      "alt_de": "Hausmuseum Vaccà Berlinghieri"
+    },
+    {
+      "id": 31,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2025992320.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 32,
+      "category": "casa",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1823016400.jpg",
+      "alt": "Casa Museo Vaccà Berlinghieri",
+      "alt_it": "Casa Museo Vaccà Berlinghieri",
+      "alt_en": "Vaccà Berlinghieri House Museum",
+      "alt_de": "Hausmuseum Vaccà Berlinghieri"
+    },
+    {
+      "id": 33,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1738827031.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    },
+    {
+      "id": 34,
+      "category": "museum",
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1647926052.jpg",
+      "alt": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_it": "Museo della Civiltà Contadina di Montefoscoli",
+      "alt_en": "Museum of Rural Life in Montefoscoli",
+      "alt_de": "Museum der bäuerlichen Kultur in Montefoscoli"
+    }
+  ],
+  "backgrounds": [
+    {
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2018/05/museo3.jpg",
+      "slots": [
+        "museum-background",
+        "house-background"
+      ]
+    },
+    {
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2018/05/museo4.jpg",
+      "slots": [
+        "gallery-background"
+      ]
+    },
+    {
+      "url": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2018/05/montefoscoli.jpg",
+      "slots": [
+        "contact-background"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "concorso-letterario",
+      "category": "cultura",
+      "status": "published",
+      "translations": {
+        "it": {
+          "title": "Concorso letterario",
+          "body": "",
+          "excerpt": ""
+        },
+        "en": {
+          "title": "Literary competition",
+          "body": "",
+          "excerpt": ""
+        },
+        "de": {
+          "title": "Literaturwettbewerb",
+          "body": "",
+          "excerpt": ""
+        }
+      }
+    },
+    {
+      "slug": "montefoscolibri",
+      "category": "cultura",
+      "status": "published",
+      "translations": {
+        "it": {
+          "title": "Montefoscolibrì",
+          "body": "Montefoscoli\n\nLibri\n\nColibrì\n\nQueste tre parole, unite, hanno dato il nome a un’idea nata in seno al Concorso di Poesia e Narrativa, quella di avviare un appuntamento annuale con la letteratura, i libri, le parole.\n\nLa passione di cinque donne ne ha dato la forma:\n\ni libri disseminati per i vicoli del paese, decine di incontri con autori più o meno noti. Vecchie panchine che accolgono il lettore errante, libri nuovi ed usati, case editrici indipendenti, librerie, titoli che spaziano nei vari generi toccando la narrativa, la poesia, l’editoria per bambini, i temi sociali.\n\nMontefoscoli diventa per un giorno il Paese dei libri, si animano le strade, si ascolta, si dialoga, ci si interroga, nasce il confronto, si fanno domande, si sfogliano pagine, si trova il libro introvabile, si va all’appuntamento al buio con il testo che ci aspetta sulla bancarella, si passano di mano in mano storie, vite, racconti, immagini.\n\nMontefos- co li – brì\n\nIl paese, la comunità\n\nI libri, la cultura, l’arte\n\nIl Colibrì, l’uccello piccolo ma resiliente che, come nell’antica fiaba africana, mette a disposizione il suo impegno e fa la sua parte, come piacerebbe fare a noi con questo evento.\n\nUn piccolo “unisci i puntini” che oggi è più di una idea\n\nE’ un momento dell’anno diventato anche occasione per conoscere, incontrare e riabbracciare gli autori più affezionati che nel tempo hanno partecipato al Concorso, si sono innamorati del nostro Museo ed hanno trovato in Montefoscoli un luogo unico, accogliente e speciale dove sentirsi un po’ a casa.\n\nIl cuore di Montefoscoli in quel giorno pulsa più forte e i libri sono la linfa che lo anima",
+          "excerpt": ""
+        },
+        "en": {
+          "title": "Montefoscolibrì",
+          "body": "Montefoscoli\n\nBooks\n\nHummingbird\n\nThese three words, brought together, gave a name to an idea born within the Poetry and Fiction Competition: to establish an annual gathering dedicated to literature, books and words.\n\nThe passion of five women gave it shape:\n\nbooks scattered through the village lanes and dozens of meetings with authors, both well-known and less familiar. Old benches welcome wandering readers; new and second-hand books, independent publishers and bookshops offer titles spanning fiction, poetry, children’s publishing and social issues.\n\nFor one day Montefoscoli becomes the Village of Books. The streets come alive: people listen, talk, reflect and exchange views, ask questions and turn pages. They find the book they thought impossible to find, have a blind date with a text waiting on a stall, and pass stories, lives, tales and images from hand to hand.\n\nMontefos- co li – brì\n\nThe village, the community\n\nBooks, culture, art\n\nThe hummingbird, a small but resilient bird which, as in the old African tale, offers its efforts and does its part — just as we hope to do through this event.\n\nA little “join the dots” that is now more than an idea\n\nIt is a time of year that has also become an opportunity to meet and welcome back the most devoted authors who have taken part in the Competition over the years, fallen in love with our Museum and found in Montefoscoli a unique, welcoming and special place where they feel a little at home.\n\nOn that day the heart of Montefoscoli beats more strongly, and books are the lifeblood that animates it",
+          "excerpt": ""
+        },
+        "de": {
+          "title": "Montefoscolibrì",
+          "body": "Montefoscoli\n\nBücher\n\nKolibri\n\nDiese drei Wörter gaben gemeinsam einer Idee ihren Namen, die im Rahmen des Wettbewerbs für Lyrik und Erzählungen entstand: ein jährliches Treffen rund um Literatur, Bücher und Worte ins Leben zu rufen.\n\nDie Begeisterung von fünf Frauen gab der Idee Gestalt:\n\nBücher in den Gassen des Dorfes, Dutzende Begegnungen mit mehr oder weniger bekannten Autoren. Alte Bänke empfangen umherstreifende Leser; neue und gebrauchte Bücher, unabhängige Verlage und Buchhandlungen bieten Titel aus Erzählkunst, Lyrik und Kinderliteratur sowie zu sozialen Themen.\n\nFür einen Tag wird Montefoscoli zum Dorf der Bücher. Die Straßen werden lebendig: Man hört zu, spricht miteinander, denkt nach, tauscht sich aus, stellt Fragen und blättert in Büchern. Man findet das vermeintlich unauffindbare Buch, hat ein Blind Date mit einem Text am Bücherstand und reicht Geschichten, Leben, Erzählungen und Bilder von Hand zu Hand.\n\nMontefos- co li – brì\n\nDas Dorf, die Gemeinschaft\n\nDie Bücher, die Kultur, die Kunst\n\nDer Kolibri, ein kleiner, aber widerstandsfähiger Vogel, der wie im alten afrikanischen Märchen seinen Einsatz anbietet und seinen Teil beiträgt — so, wie auch wir es mit dieser Veranstaltung tun möchten.\n\nEin kleines „Verbinde die Punkte“, das heute mehr als eine Idee ist\n\nEin Zeitpunkt im Jahr, der auch zur Gelegenheit geworden ist, die treuesten Autoren wiederzusehen und zu begrüßen: Menschen, die über die Jahre am Wettbewerb teilgenommen, unser Museum liebgewonnen und in Montefoscoli einen einzigartigen, einladenden und besonderen Ort gefunden haben, an dem sie sich ein wenig zu Hause fühlen.\n\nAn diesem Tag schlägt das Herz von Montefoscoli kräftiger, und die Bücher sind der Lebenssaft, der es belebt",
+          "excerpt": ""
+        }
+      }
+    },
+    {
+      "slug": "e-poesia",
+      "category": "cultura",
+      "status": "published",
+      "translations": {
+        "it": {
+          "title": "…e Poesia",
+          "body": "I puntini di sospensione davanti al titolo di questa iniziativa simboleggiano tutta la vita che accade prima di essere raccontata e perché no? Dalla leggerezza e profondità della Poesia. Persone che si incontrano, ognuna con le proprie storie da condividere, nelle forme più personali e variegate purchè ci sia uno spazio di libertà espressiva. Può avvenire tra i mattoni consumati dell’antico frantoio o tra il frinire delle cicale nell’oggiato d’estate. Il Museo diventa cornice di parole ispirate, vissute, usate offerte e accolte da un semplice applauso. Ognuno porta nella forma che più gli piace poesie proprie, conosciute o inedite. La musica è sempre una piacevole compagna o protagonista. L’arte un canale per risvegliare la meraviglia.",
+          "excerpt": ""
+        },
+        "en": {
+          "title": "…and Poetry",
+          "body": "The ellipsis before the title of this initiative symbolises all the life that happens before it is told, perhaps through the lightness and depth of poetry. People meet, each with their own stories to share in the most personal and varied forms, as long as there is room for freedom of expression. It may happen among the worn bricks of the old olive mill or amid the song of cicadas in the summer loggia. The Museum becomes a setting for inspired and lived words, spoken, offered and welcomed with a simple round of applause. Everyone brings poems in whatever form they prefer: their own, familiar or unpublished. Music is always a welcome companion or takes centre stage. Art is a way to awaken wonder.",
+          "excerpt": ""
+        },
+        "de": {
+          "title": "…und Poesie",
+          "body": "Die Auslassungspunkte vor dem Titel dieser Initiative stehen für das ganze Leben, das geschieht, bevor davon erzählt wird — warum nicht mit der Leichtigkeit und Tiefe der Poesie? Menschen begegnen sich, jeder mit eigenen Geschichten, die in ganz persönlichen und vielfältigen Formen geteilt werden, solange Raum für freie Ausdrucksformen bleibt. Das kann zwischen den abgenutzten Ziegeln der alten Ölmühle oder im sommerlichen Zirpen der Zikaden in der Loggia geschehen. Das Museum wird zum Rahmen für inspirierte, gelebte und gesprochene Worte, die dargeboten und mit einem einfachen Applaus aufgenommen werden. Jeder bringt Gedichte in der Form mit, die ihm gefällt: eigene, bekannte oder unveröffentlichte. Musik ist dabei stets eine willkommene Begleitung oder steht selbst im Mittelpunkt. Kunst ist ein Weg, das Staunen neu zu wecken.",
+          "excerpt": ""
+        }
+      }
+    },
+    {
+      "slug": "un-museo-da-paura",
+      "category": "cultura",
+      "status": "published",
+      "translations": {
+        "it": {
+          "title": "Un museo da paura",
+          "body": "Il Museo è sicuramente un luogo affascinante, a molti sconosciuto, a tratti buio, con anfratti e oggetti talvolta inquietanti. Si presterebbe tantissimo ad ospitare una festa di halloween! E’ così che è nata l’idea. Poi però si è trasformata in una vera e propria occasione di ricerca.  La tradizione popolare contadina e in particolare toscana, è ricca di storie, aneddoti, personaggi e presenze atte a stimolare l’immaginazione e le paure delle persone. Così con il nostro percorso, all’interno del Museo della Civiltà Contadina, vorremmo far conoscere e vivere al visitatore le paure della tradizione popolare dei nostri nonni. Ogni partecipante arriva con il proprio immaginario fatto di zucche e scheletri appesi ovunque ma ne esce arricchito dai racconti che un tempo e forse ancora oggi, possono essere monito, stimolo alla prudenza o semplicemente un modo per far sbarrare gli occhi a grandi e piccoli, riuniti intorno al fuoco scalpitante, in attesa di sentire il richiamo di una civetta in lontananza.",
+          "excerpt": ""
+        },
+        "en": {
+          "title": "A museum of fright",
+          "body": "The Museum is certainly a fascinating place, unfamiliar to many, dark in places and full of corners and objects that can seem unsettling. It would be a wonderful setting for a Halloween party! That was how the idea began, but it developed into a real opportunity for research. Rural folk tradition, especially in Tuscany, is rich in stories, anecdotes, characters and presences that stir people’s imaginations and fears. Through our route inside the Museum of Rural Life in Montefoscoli, we aim to introduce visitors to the fears of our grandparents’ folk tradition and let them experience them. Each participant arrives with an imagination full of pumpkins and skeletons hanging everywhere, but leaves enriched by tales that once — and perhaps still today — could serve as a warning, encourage caution or simply make the eyes of young and old widen as they gathered around a crackling fire, waiting to hear an owl call in the distance.",
+          "excerpt": ""
+        },
+        "de": {
+          "title": "Ein Museum zum Gruseln",
+          "body": "Das Museum ist ein faszinierender Ort, vielen unbekannt, stellenweise dunkel und voller Winkel und Gegenstände, die manchmal unheimlich wirken. Es wäre der ideale Ort für ein Halloweenfest! So entstand die Idee. Doch daraus wurde eine echte Gelegenheit zur Erforschung der Volkskultur. Die bäuerliche, besonders die toskanische Überlieferung ist reich an Geschichten, Anekdoten, Gestalten und Erscheinungen, die Fantasie und Ängste der Menschen anregen. Mit unserem Rundgang durch das Museum der bäuerlichen Kultur in Montefoscoli möchten wir Besuchern die Ängste aus der Volksüberlieferung unserer Großeltern nahebringen und erlebbar machen. Die Teilnehmenden kommen mit Bildern von Kürbissen und überall aufgehängten Skeletten im Kopf, gehen aber bereichert durch Erzählungen, die früher — und vielleicht noch heute — als Warnung dienen, zur Vorsicht mahnen oder einfach die Augen von Groß und Klein weiten konnten, wenn sie am knisternden Feuer zusammensaßen und auf den fernen Ruf einer Eule warteten.",
+          "excerpt": ""
+        }
+      }
+    },
+    {
+      "slug": "museo-sotto-un-altra-luce",
+      "category": "cultura",
+      "status": "published",
+      "translations": {
+        "it": {
+          "title": "Un museo sotto un’altra luce",
+          "body": "",
+          "excerpt": ""
+        },
+        "en": {
+          "title": "A museum in a different light",
+          "body": "",
+          "excerpt": ""
+        },
+        "de": {
+          "title": "Ein Museum in einem anderen Licht",
+          "body": "",
+          "excerpt": ""
+        }
+      }
+    },
+    {
+      "slug": "un-giorno-da-presepe",
+      "category": "cultura",
+      "status": "published",
+      "translations": {
+        "it": {
+          "title": "Un giorno da presepe",
+          "body": "Dopo 8 secoli di storia il presepe esercita ancora un certo fascino per credenti e non. Costituisce una rappresentazione della vita e quindi abbiamo pensato potesse essere proprio il mezzo migliore, per aiutarci a riflettere ancora sulla vita nelle sue varie sfaccettature. Un presepe vivente che non rappresentasse solo quell’evento ma portasse lo sguardo del visitatore ad una ricerca interiore, magari facendoci aiutare anche dall’arte pittorica. Ecco che attraverso scene di vita quotidiana prima e dopo tramite quadri viventi ripresi da autori più o meno famosi, lo spettatore è invitato a compiere un viaggio accompagnato da descrizioni e riflessioni da meditare o semplicemente ascoltare, lasciandosi coinvolgere dagli spazi suggestivi del Museo della Civiltà Contadina di Montefoscoli. Le scene sono realizzate con materiali di recupero ma valorizzati nella loro espressività dalle pose e dalle espressioni dei volontari che impersonano i vari personaggi. I testi sono frutto di attenta ricerca e libera interpretazione dell’ideatore.",
+          "excerpt": ""
+        },
+        "en": {
+          "title": "A day in the nativity scene",
+          "body": "After eight centuries of history, the nativity scene still holds a certain fascination for believers and non-believers alike. It represents life, so we thought it could be the best way to help us reflect on life in its many aspects. We envisaged a living nativity scene that would do more than depict that event: it would guide visitors towards an inner exploration, perhaps with the help of painting. First through scenes of everyday life and then through living tableaux inspired by more or less well-known artists, spectators are invited on a journey accompanied by descriptions and reflections to consider or simply listen to, immersed in the evocative spaces of the Museum of Rural Life in Montefoscoli. The scenes use reclaimed materials, their expressive potential enhanced by the poses and expressions of the volunteers portraying the characters. The texts are the result of careful research and the creator’s own interpretation.",
+          "excerpt": ""
+        },
+        "de": {
+          "title": "Ein Tag in der lebenden Krippe",
+          "body": "Nach acht Jahrhunderten Geschichte übt die Krippe noch immer eine gewisse Faszination auf Gläubige und Nichtgläubige aus. Sie stellt das Leben dar, und so schien sie uns besonders geeignet, gemeinsam über dessen viele Facetten nachzudenken. Wir wollten eine lebende Krippe schaffen, die nicht nur dieses Ereignis darstellt, sondern den Blick der Besucher auf eine innere Suche lenkt, vielleicht auch mithilfe der Malerei. Zunächst durch Alltagsszenen, später durch lebende Bilder nach Werken mehr oder weniger bekannter Künstler wird das Publikum auf eine Reise eingeladen. Beschreibungen und Gedanken begleiten sie, zum Nachdenken oder einfach zum Zuhören, eingebettet in die eindrucksvollen Räume des Museums der bäuerlichen Kultur in Montefoscoli. Für die Szenen werden wiederverwendete Materialien eingesetzt, deren Ausdruckskraft durch die Haltung und Mimik der freiwilligen Darsteller verstärkt wird. Die Texte beruhen auf sorgfältiger Recherche und freier Interpretation ihres Urhebers.",
+          "excerpt": ""
+        }
+      }
+    }
+  ],
+  "pages": [
+    {
+      "slug": "museo-storia",
+      "status": "published",
+      "translations": {
+        "it": {
+          "title": "Il Museo",
+          "body": "Quando un’Amministrazione comunale, attenta alla promozione del proprio territorio incontra un gruppo di cittadini attenti a valorizzare la propria tradizione e una famiglia lungimirante comprende l’importanza di un bene privato come identità condivisa, allora, può nascere qualcosa di inatteso e aprire un piccolo paese alla bellezza della propria storia per rivolgere uno sguardo più fiducioso verso il futuro. Così è iniziata la Storia del Museo della Civiltà contadina di Montefoscoli. Negli anni ’90 l’amministrazione era intenzionata a valorizzare le varie frazioni del Comune di Palaia. A Montefoscoli ha incontrato un gruppo di paesani volenterosi che hanno individuato, nelle proprie radici contadine, le caratteristiche da tramandare alle generazioni future. La Famiglia Donalisio, diretti discendenti della Famiglia Vaccà Berlinghieri, hanno messo a disposizione la propria secolare fattoria, ormai giunta al termine del suo lavoro attivo, riconoscendone sia il valore storico, estetico e identitario. Intorno a questa nuova realtà è nata un’associazione il Comitato di Promozione Culturale di Montefoscoli. Successivamente la sinergia si è mantenuta e rafforzata nel tempo, attraverso l’organizzazione della Festa della Civiltà Contadina e la tavolata lungo tutto il paese in occasione della Fiera paesana. Momenti di ritrovo e condivisione con vecchi e nuovi paesani. La gestione del Museo ha poi richiesto più attenzioni ed ecco che nel 2018 si è venuta a creare l’Associazione Museo della Civiltà Contadina di Montefoscoli ETS che con i suoi volontari cerca di raccontare la storia rurale del territorio, attraverso la ricerca delle tradizioni che la caratterizzano e coinvolgendo i visitatori in varie iniziative culturali, spaziando dalla Cucina, al Teatro, all’Arte pittorica, fotografica e musicale. Un luogo antico, il Museo, palcoscenico naturale delle molte vite che lo hanno attraversato ma luogo tuttora vivo e vitale per chiunque sappia coglierne l’unicità e la magia.",
+          "excerpt": ""
+        },
+        "en": {
+          "title": "The Museum",
+          "body": "When a municipal administration committed to promoting its area meets a group of citizens keen to preserve their traditions, and a forward-looking family recognises the importance of private heritage as a shared identity, something unexpected can happen: a small village can open itself to the beauty of its history and look more confidently to the future. This is how the story of the Museum of Rural Life in Montefoscoli began. In the 1990s, the administration wanted to promote the various villages in the municipality of Palaia. In Montefoscoli it met a group of willing residents who identified their rural roots as a heritage to pass on to future generations. The Donalisio family, direct descendants of the Vaccà Berlinghieri family, made their centuries-old farm available as its working life came to an end, recognising its historical, aesthetic and communal value. Around this new venture an association was established: the Committee for Cultural Promotion in Montefoscoli. Cooperation continued and grew stronger over time through the Festival of Rural Life and the long communal table stretching through the village during its annual fair: opportunities for old and new residents to meet and share. The Museum then required greater attention, and in 2018 the Associazione Museo della Civiltà Contadina di Montefoscoli ETS was established. Through its volunteers, it seeks to tell the rural history of the area by researching its traditions and involving visitors in cultural activities ranging from cooking and theatre to painting, photography and music. An ancient place, the Museum is a natural stage for the many lives that have passed through it, yet still alive and vibrant for anyone who can sense its uniqueness and magic.",
+          "excerpt": ""
+        },
+        "de": {
+          "title": "Das Museum",
+          "body": "Wenn eine Gemeindeverwaltung, die ihr Gebiet fördern möchte, auf Bürger trifft, die ihre Tradition bewahren wollen, und eine weitsichtige Familie erkennt, wie privates Kulturgut zu einer gemeinsamen Identität beitragen kann, entsteht manchmal etwas Unerwartetes: Ein kleines Dorf öffnet sich der Schönheit seiner Geschichte und blickt zuversichtlicher in die Zukunft. So begann die Geschichte des Museums der bäuerlichen Kultur in Montefoscoli. In den 1990er-Jahren wollte die Verwaltung die verschiedenen Ortsteile der Gemeinde Palaia aufwerten. In Montefoscoli begegnete sie engagierten Dorfbewohnern, die in ihren bäuerlichen Wurzeln das Erbe sahen, das sie an künftige Generationen weitergeben wollten. Die Familie Donalisio, direkte Nachfahren der Familie Vaccà Berlinghieri, stellte ihren jahrhundertealten Gutshof zur Verfügung, dessen aktive Bewirtschaftung zu Ende ging. Sie erkannte seinen historischen, ästhetischen und identitätsstiftenden Wert. Um dieses neue Vorhaben entstand der Verein Comitato di Promozione Culturale di Montefoscoli. Die Zusammenarbeit blieb bestehen und wurde durch das Fest der bäuerlichen Kultur und die lange gemeinsame Tafel durch das ganze Dorf anlässlich des Jahrmarkts weiter gestärkt: Gelegenheiten für alte und neue Dorfbewohner, sich zu begegnen und Gemeinschaft zu erleben. Die Betreuung des Museums erforderte zunehmend Aufmerksamkeit. So entstand 2018 die Associazione Museo della Civiltà Contadina di Montefoscoli ETS. Ihre Freiwilligen erzählen die ländliche Geschichte der Gegend, erforschen die prägenden Traditionen und beziehen Besucher in kulturelle Veranstaltungen ein, von Küche und Theater bis zu Malerei, Fotografie und Musik. Das Museum ist ein alter Ort, eine natürliche Bühne der vielen Leben, die ihn durchquert haben, und dennoch lebendig für alle, die seine Einzigartigkeit und seinen Zauber entdecken.",
+          "excerpt": ""
+        }
+      },
+      "photoUrl": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1889452088.jpg"
+    },
+    {
+      "slug": "casa-museo",
+      "status": "published",
+      "translations": {
+        "it": {
+          "title": "Casa Museo",
+          "body": "Il Museo della Casa Vaccà Berlinghieri nasce da una valigia particolare che nutre il desiderio di essere riaperta dopo quasi due secoli dal suo ultimo utilizzo, per tornare ad esporre la propria ricchezza. L’apertura della valigia e l’esposizione del suo contenuto, i ferri chirurgici utilizzati dal Dott. Andrea Vccà Berlighieri, nella suggestiva cornice del tempio di Minerva Medica a Montefoscoli, richiamano molti visitatori, curiosi e appassionati. La prima esposizione ha molto successo. Il patrimonio, ormai svelato al pubblico, riceve un’allettante offerta compresa la Biblioteca, appartenuta all’illustre medico. Ma la valigia, per volontà della proprietaria Costanza Filippeschi, deve rimanere tesoro di Montefoscoli e così torna a chiudersi. L’interesse però fa nascere l’idea di provare ad allestire una mostra permanente e perché no, proprio nelle stanze che hanno dato casa agli studi e alle ricerche del medico. Ci vogliono però teche, illuminazione adeguata, allarme e manutenzione, per valorizzare un così grande capitale. E’ da lontano che arriva una Signora olandese, Mirjam Konings Gude, dall’aspetto riservato, piccola di statura ma con una grande visione che decide di donare, per la realizzazione del progetto, una cospicua somma di denaro. L’Amministrazione Provinciale apprezza l’iniziativa e da un ulteriore aiuto economico. L’allora associazione “Comitato di promozione culturale di Montefoscoli” gestore della festa paesana e del Museo della Civiltà Contadina, contribuisce mettendo la mano d’opera e i pochi soldi che ha potuto raccogliere. Ancora una volta è per la lungimirante sinergia tra i diversi soggetti coinvolti che, nel 2005, vede la luce la Casa Museo Vaccà Berlighieri. La mostra comprende il salone d’accoglienza su cui si affacciano, la sala da pranzo e il salottino con la storica e ricchissima Biblioteca dove, finalmente, la valigia può rimanere sempre aperta e mostrare tutto il suo insolito e affascinante contenuto; gli strumenti con cui, agli albori della chirurgia moderna, il Dott. Andrea Vaccà Berlighieri operava i propri pazienti, senza distinzione di ceto sociale ma nell’intento di preservare la vita e contribuire al progresso della scienza medica.",
+          "excerpt": ""
+        },
+        "en": {
+          "title": "House Museum",
+          "body": "The Vaccà Berlinghieri House Museum began with an unusual suitcase that seemed to invite reopening almost two centuries after it was last used, so that its treasures could be displayed again. Opening the suitcase and exhibiting its contents — the surgical instruments used by Dr Andrea Vaccà Berlinghieri — in the evocative setting of the Temple of Minerva Medica in Montefoscoli attracted many curious and enthusiastic visitors. The first exhibition was a great success. Once revealed to the public, the collection, including the library belonging to the distinguished physician, received an attractive offer. But its owner, Costanza Filippeschi, wanted the suitcase to remain a treasure of Montefoscoli, and so it closed again. The interest it generated nevertheless suggested a permanent exhibition, perhaps in the very rooms where the doctor had studied and carried out his research. Display cases, suitable lighting, an alarm system and maintenance were needed to do justice to this remarkable heritage. Support came from afar: a Dutch woman, Mirjam Konings Gude, reserved and small in stature but with a great vision, decided to make a substantial donation to the project. The provincial administration recognised the initiative and provided further financial support. The then Committee for Cultural Promotion in Montefoscoli, which organised the village festival and managed the Museum of Rural Life, contributed labour and the modest funds it had raised. Once again, thanks to the forward-looking cooperation of all involved, the Vaccà Berlinghieri House Museum opened in 2005. The exhibition includes the reception hall, leading to the dining room and sitting room with its historic and exceptionally rich library. Here the suitcase can finally stay open and display its unusual and fascinating contents: the instruments with which, at the dawn of modern surgery, Dr Andrea Vaccà Berlinghieri operated on his patients without distinction of social class, seeking to preserve life and contribute to the progress of medical science.",
+          "excerpt": ""
+        },
+        "de": {
+          "title": "Hausmuseum",
+          "body": "Das Hausmuseum Vaccà Berlinghieri begann mit einem besonderen Koffer, der nach fast zwei Jahrhunderten seit seinem letzten Gebrauch wieder geöffnet werden sollte, um seinen kostbaren Inhalt zu zeigen. Die Öffnung des Koffers und die Ausstellung der darin enthaltenen chirurgischen Instrumente von Dr. Andrea Vaccà Berlinghieri im stimmungsvollen Tempel der Minerva Medica in Montefoscoli zogen viele neugierige und interessierte Besucher an. Die erste Ausstellung war sehr erfolgreich. Für das nun öffentlich bekannte Erbe, einschließlich der Bibliothek des bedeutenden Arztes, ging ein verlockendes Angebot ein. Doch nach dem Willen seiner Eigentümerin Costanza Filippeschi sollte der Koffer ein Schatz von Montefoscoli bleiben, und so wurde er wieder geschlossen. Das Interesse brachte jedoch die Idee einer Dauerausstellung hervor — vielleicht sogar in den Räumen, in denen der Arzt einst studiert und geforscht hatte. Dafür brauchte es Vitrinen, geeignete Beleuchtung, eine Alarmanlage und Pflege, um diesem großen Erbe gerecht zu werden. Unterstützung kam aus der Ferne: Die Niederländerin Mirjam Konings Gude, zurückhaltend und klein von Gestalt, aber mit einer großen Vision, beschloss, eine beträchtliche Summe für das Vorhaben zu spenden. Die Provinzverwaltung würdigte die Initiative und unterstützte sie ebenfalls finanziell. Der damalige Verein Comitato di Promozione Culturale di Montefoscoli, der das Dorffest und das Museum der bäuerlichen Kultur betreute, steuerte Arbeitskraft und die bescheidenen gesammelten Mittel bei. Dank des weitsichtigen Zusammenwirkens aller Beteiligten wurde 2005 das Hausmuseum Vaccà Berlinghieri eröffnet. Die Ausstellung umfasst den Empfangssaal, an den sich das Esszimmer und der Salon mit der historischen, außerordentlich reichen Bibliothek anschließen. Hier kann der Koffer endlich dauerhaft geöffnet bleiben und seinen ungewöhnlichen und faszinierenden Inhalt zeigen: die Instrumente, mit denen Dr. Andrea Vaccà Berlinghieri zu Beginn der modernen Chirurgie seine Patienten ohne Unterschied ihrer sozialen Herkunft operierte, um Leben zu bewahren und zum Fortschritt der medizinischen Wissenschaft beizutragen.",
+          "excerpt": ""
+        }
+      },
+      "photoUrl": "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1876894164.jpg"
+    }
+  ],
+  "collections": {
+    "home-carousel": [
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1889452088.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2006950140.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2087678885.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1941893224.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1857045544-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1848175110.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1793015185.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1560564221-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1214170237.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1147205863-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1726742513.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1625849519.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1543071866.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1189736553.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1742910767.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1668313453.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1406857213.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1264098756.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1177644616.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1773488409.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1703924090.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1620659934-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1250776894-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1150224662.jpg"
+    ],
+    "public-gallery": [
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1889452088.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2006950140.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2087678885.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1941893224.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1876894164.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1857045544-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1848175110.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1793015185.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1818738624.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1560564221-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1214170237.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1147205863-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1726742513.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1625849519.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1543071866.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1189736553.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1297914841.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1130157496-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1742910767.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1668313453.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1406857213.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1264098756.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1177644616.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1092830580-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1773488409.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1703924090.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1620659934-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1250776894-1.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1150224662.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1226060812.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_2025992320.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1823016400.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1738827031.jpg",
+      "https://www.museociviltacontadinamontefoscoli.it/wp-content/uploads/2017/02/museomontefoscoli_20120405_1647926052.jpg"
+    ]
+  }
+}

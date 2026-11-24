@@ -1,5 +1,9 @@
 # Revisione del Sviluppo del Sito Web — Museo della Civiltà Contadina di Montefoscoli
 
+> **Nota operativa (30 ottobre 2026):** questo README conserva una descrizione storica e alcune dichiarazioni sulle feature non ancora validate. Per lo stato corrente consultare `PROJECT_STATUS.md`. React/Vite è in `frontend/`, PHP/MySQL in `backend/`, Compose e Docker locali in `devops/`. L'area `/amministrazione` gestisce login e, in questa fase, eventi; altri moduli CMS sono ancora in lavorazione. Verifiche frontend: `npm ci --prefix frontend`, quindi `npm --prefix frontend run <script>`. Test backend: `docker compose -f devops/compose.yaml run --rm test test`. Build FTP: `npm --prefix frontend run build`, poi `node scripts/package-aruba.mjs`; il risultato è in `release/aruba/ftp/`. Per conservare più pacchetti o generarne uno successivo, usa ogni volta una nuova cartella, ad esempio `node scripts/package-aruba.mjs --out release/aruba/2026-10-30/ftp`. Il percorso deve restare dentro `release/` e non deve già contenere file: il generatore rifiuta intenzionalmente di sovrascriverli. Docker è solo sviluppo locale e non va caricato su Aruba.
+
+> **Perimetro pubblico rivisto (23 novembre 2026):** seguire `PROJECT_STATUS.md` e i materiali in `customer-analysis`. Il sito pubblico espone Home, Museo, Casa Museo, Galleria fotografica, Contatti e sei pagine iniziativa. Prenotazioni, Pianifica visita e Museo e dintorni non sono rotte pubbliche. L'amministratore locale Compose è `admin@museo.local` / `Montefoscoli-Locale-2026!`; non usare queste credenziali in produzione. Il login reale non è stato verificato in questa sessione perché la pipe Docker Desktop ha negato l'accesso.
+
 In seguito all'analisi dettagliata contenuta in `analisi_requisiti_sito_museo_montefoscoli.md`, abbiamo eseguito una revisione completa e un aggiornamento di tutte le componenti del sito.
 
 ---
@@ -37,7 +41,7 @@ In seguito all'analisi dettagliata contenuta in `analisi_requisiti_sito_museo_mo
 - **Banner Cookie GDPR**: Componente `CookieBanner.jsx` conforme alle direttive Garante Privacy / IAB Europe con salvataggio preferenze in `localStorage`.
 - **Modali Legali**: Modali interattivi in sovrimpressione per *Privacy Policy*, *Cookie Policy* e *Dichiarazione di Accessibilità WCAG 2.1 AA*.
 - **Navigazione da Tastiera & Skip Link**: Inserito il link di salto al contenuto principale (`.skip-link`) in testata per screen reader e navigazione tastiera.
-- **Dati Strutturati Schema.org (JSON-LD)**: Inserito markup `Museum` in `index.html` con coordinate GPS, orari, indirizzo, email e indicatore di ingresso gratuito.
+- **Dati Strutturati Schema.org (JSON-LD)**: Inserito markup `Museum` in `frontend/index.html` con coordinate GPS, orari, indirizzo, email e indicatore di ingresso gratuito.
 
 ---
 

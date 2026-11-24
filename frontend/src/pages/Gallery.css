@@ -1,0 +1,162 @@
+.page-hero--gallery {
+  background-size: cover;
+  background-position: center;
+}
+
+/* Mode Tabs */
+.gallery-tabs-wrap {
+  background: var(--color-olive);
+  padding: var(--space-md) 0;
+  border-bottom: 2px solid var(--color-gold);
+}
+
+.gallery-tabs-inner {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-lg);
+}
+
+.gallery-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.5rem;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(255,255,255,0.08);
+  color: var(--color-white);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.gallery-tab-btn:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.gallery-tab-btn--active {
+  background: var(--color-gold);
+  color: var(--color-near-black);
+  border-color: var(--color-gold);
+}
+
+/* ---- Gallery Grid ---- */
+.gallery-grid {
+  columns: 3;
+  column-gap: var(--space-md);
+  gap: var(--space-md);
+}
+
+.gallery-item {
+  break-inside: avoid;
+  margin-bottom: var(--space-md);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  background: var(--color-cream-dark);
+}
+
+.gallery-item img {
+  width: 100%;
+  display: block;
+  transition: transform 0.4s ease;
+  min-height: 140px;
+  object-fit: cover;
+}
+
+.gallery-item:hover img { transform: scale(1.04); }
+
+.gallery-item__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(26,26,24,0.82) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-lg);
+}
+
+.gallery-item:hover .gallery-item__overlay { opacity: 1; }
+
+.gallery-item__overlay p {
+  font-size: 0.825rem;
+  color: rgba(255,255,255,0.9);
+  line-height: 1.4;
+}
+
+/* Virtual Tour Card */
+.virtual-tour-card {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-2xl);
+}
+
+.virtual-tour-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto var(--space-2xl);
+}
+
+.virtual-tour-header h2 {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  color: var(--color-olive);
+  margin: var(--space-xs) 0 var(--space-sm);
+}
+
+.virtual-tour-preview {
+  height: 480px;
+  border-radius: var(--radius-xl);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+
+.virtual-tour-overlay {
+  background: linear-gradient(to top, rgba(26,26,24,0.9) 0%, transparent 100%);
+  padding: var(--space-2xl);
+  color: var(--color-white);
+  width: 100%;
+}
+
+.virtual-tour-badge {
+  display: inline-block;
+  background: var(--color-gold);
+  color: var(--color-near-black);
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.7rem;
+  border-radius: var(--radius-full);
+  margin-bottom: var(--space-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.virtual-tour-overlay h3 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--color-white);
+  margin-bottom: var(--space-xs);
+}
+
+.virtual-tour-overlay p {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.8);
+}
+
+@media (max-width: 768px) {
+  .gallery-grid { columns: 2; }
+  .virtual-tour-preview { height: 320px; }
+}
+
+@media (max-width: 480px) {
+  .gallery-grid { columns: 1; }
+  .gallery-tabs-inner { flex-direction: column; }
+}

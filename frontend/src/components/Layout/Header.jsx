@@ -1,0 +1,180 @@
+import { useState, useEffect } from 'react'
+import { NavLink, Link } from '../LanguageLink'
+import { useNavigate } from 'react-router-dom'
+import { useSiteSettings } from '../../context/SiteSettingsContext'
+import { useTranslation } from 'react-i18next'
+import { Menu, X, Globe, Phone } from 'lucide-react'
+import './Header.css'
+
+
+
+export default function Header() {
+  const { t, i18n } = useTranslation()
+  const navigate=useNavigate()
+  const {settings:s}=useSiteSettings()
+  const [scrolled, setScrolled] = useState(false)
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [langOpen, setLangOpen] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40)
+    window.addEventListener('scroll', onScroll)
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? 'hidden' : ''
+    return () => { document.body.style.overflow = '' }
+  }, [menuOpen])
+
+  const changeLanguage = (lng) => {
+    i18n.changeLanguage(lng)
+    localStorage.setItem('museo-lang', lng)
+    const url = new URL(window.location.href)
+    if (lng === 'it') url.searchParams.delete('lang')
+    else url.searchParams.set('lang', lng)
+    navigate(`${url.pathname}${url.search}${url.hash}`,{replace:true})
+    setLangOpen(false)
+  }
+
+  const navLinks = [
+    { to: '/',                 label: t('nav.home'),     end: true },
+    { to: '/museo',            label: t('nav.museum') },
+    { to: '/casa-museo',       label: t('nav.house') },
+    { to: '/eventi', label: t('nav.events') },
+    { to: '/galleria',         label: t('nav.gallery') },
+    { to: '/contatti',         label: t('nav.contact') },
+  ]
+
+  const getCurrentLangLabel = () => {
+    if (i18n.language === 'en') return 'EN'
+    if (i18n.language === 'de') return 'DE'
+    return 'IT'
+  }
+
+  return (
+    <>
+      {/* Accessibility Skip Link */}
+      <a href="#main-content" className="skip-link">
+        {t('public.skip')}
+      </a>
+
+      {/* Top info bar */}
+      <div className="topbar">
+        <div className="container topbar__inner">
+          <a href={`tel:${s.phone.replace(/[^+0-9]/g,'')}`} className="topbar__phone"><Phone size={13} /> {s.phone}</a>
+        </div>
+      </div>
+
+      {/* Main header */}
+      <header className={`header ${scrolled ? 'header--scrolled' : ''}`}>
+        <div className="container header__inner">
+          {/* Logo */}
+          <Link to="/" className="header__logo" onClick={() => setMenuOpen(false)}>
+            <div className="header__logo-emblem">
+              <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="30" cy="30" r="28" stroke="currentColor" strokeWidth="1.5"/>
+                <path d="M15 38 C20 28, 28 24, 30 22 C32 24, 40 28, 45 38" stroke="currentColor" strokeWidth="1.5" fill="none"/>
+                <ellipse cx="30" cy="22" rx="5" ry="7" stroke="currentColor" strokeWidth="1.5" fill="none"/>
+                <path d="M22 38 L38 38" stroke="currentColor" strokeWidth="1.5"/>
+                <path d="M10 42 L50 42" stroke="currentColor" strokeWidth="1.2"/>
+              </svg>
+            </div>
+            <div className="header__logo-text">
+              <span className="header__logo-name">Museo della Civiltà Contadina</span>
+              <span className="header__logo-sub">Montefoscoli · Palaia · Pisa</span>
+            </div>
+          </Link>
+
+          {/* Desktop nav */}
+          <nav className="header__nav" aria-label={t('public.navigation')}>
+            {navLinks.map(link => (
+              <NavLink
+                key={link.to}
+                to={link.to}
+                end={link.end}
+                className={({ isActive }) => `header__nav-link ${isActive ? 'header__nav-link--active' : ''}`}
+              >
+                {link.label}
+              </NavLink>
+            ))}
+
+          </nav>
+
+          {/* Language + hamburger */}
+          <div className="header__actions">
+            <div className="lang-switcher" onMouseLeave={() => setLangOpen(false)}>
+              <button
+                className="lang-switcher__btn"
+                onClick={() => setLangOpen(!langOpen)}
+                aria-label={`${getCurrentLangLabel()} — ${t('public.changeLanguage')}`}
+                aria-expanded={langOpen}
+              >
+                <Globe size={16} />
+                <span>{getCurrentLangLabel()}</span>
+              </button>
+              {langOpen && (
+                <div className="lang-switcher__dropdown">
+                  <button
+                    className={`lang-switcher__option ${i18n.language === 'it' ? 'active' : ''}`}
+                    onClick={() => changeLanguage('it')}
+                  >
+                    🇮🇹 Italiano
+                  </button>
+                  <button
+                    className={`lang-switcher__option ${i18n.language === 'en' ? 'active' : ''}`}
+                    onClick={() => changeLanguage('en')}
+                  >
+                    🇬🇧 English
+                  </button>
+                  <button
+                    className={`lang-switcher__option ${i18n.language === 'de' ? 'active' : ''}`}
+                    onClick={() => changeLanguage('de')}
+                  >
+                    🇩🇪 Deutsch
+                  </button>
+                </div>
+              )}
+            </div>
+
+            <button
+              className="header__hamburger"
+              onClick={() => setMenuOpen(!menuOpen)}
+              aria-label={t('public.toggleMenu')}
+              aria-expanded={menuOpen}
+            >
+              {menuOpen ? <X size={22} /> : <Menu size={22} />}
+            </button>
+          </div>
+        </div>
+      </header>
+
+      {/* Mobile drawer */}
+      <div className={`mobile-menu ${menuOpen ? 'mobile-menu--open' : ''}`} aria-hidden={!menuOpen} inert={!menuOpen}>
+        <nav className="mobile-menu__nav">
+          {navLinks.map(link => (
+            <NavLink
+              key={link.to}
+              to={link.to}
+              end={link.end}
+              className={({ isActive }) => `mobile-menu__link ${isActive ? 'mobile-menu__link--active' : ''}`}
+              onClick={() => setMenuOpen(false)}
+            >
+              {link.label}
+            </NavLink>
+          ))}
+        </nav>
+        <div className="mobile-menu__lang">
+          <button className={i18n.language === 'it' ? 'active' : ''} onClick={() => { changeLanguage('it'); setMenuOpen(false) }}>🇮🇹 Italiano</button>
+          <button className={i18n.language === 'en' ? 'active' : ''} onClick={() => { changeLanguage('en'); setMenuOpen(false) }}>🇬🇧 English</button>
+          <button className={i18n.language === 'de' ? 'active' : ''} onClick={() => { changeLanguage('de'); setMenuOpen(false) }}>🇩🇪 Deutsch</button>
+        </div>
+        <div className="mobile-menu__contact">
+          <a href={`tel:${s.phone.replace(/[^+0-9]/g,'')}`}>📞 {s.phone}</a>
+          <a href={`mailto:${s.email}`}>✉️ {s.email}</a>
+        </div>
+      </div>
+      {menuOpen && <div className="mobile-menu__overlay" onClick={() => setMenuOpen(false)} />}
+    </>
+  )
+}

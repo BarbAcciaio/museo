@@ -1,0 +1,670 @@
+{
+  "base": "http://127.0.0.1:8081",
+  "date": "2026-11-24T16:17:23.419Z",
+  "checks": [
+    {
+      "path": "/",
+      "viewport": 1440,
+      "status": 200,
+      "title": "Museo della Civiltà Contadina di Montefoscoli e Casa Museo Vaccà Berlinghieri | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/museo",
+      "viewport": 1440,
+      "status": 200,
+      "title": "Il Museo | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/museo",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/museo"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/museo?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/museo?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/casa-museo",
+      "viewport": 1440,
+      "status": 200,
+      "title": "Casa Museo | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/casa-museo",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/casa-museo"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/casa-museo?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/casa-museo?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/galleria",
+      "viewport": 1440,
+      "status": 200,
+      "title": "Galleria fotografica | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/galleria",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/galleria"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/galleria?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/galleria?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/contatti",
+      "viewport": 1440,
+      "status": 200,
+      "title": "Contatti | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/contatti",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/contatti"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/contatti?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/contatti?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi",
+      "viewport": 1440,
+      "status": 200,
+      "title": "Eventi | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/un-giorno-da-presepe",
+      "viewport": 1440,
+      "status": 200,
+      "title": "Un giorno da presepe | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/un-giorno-da-presepe",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/un-giorno-da-presepe"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/un-giorno-da-presepe?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/un-giorno-da-presepe?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/museo-sotto-un-altra-luce",
+      "viewport": 1440,
+      "status": 200,
+      "title": "Un museo sotto un’altra luce | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/museo-sotto-un-altra-luce",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/museo-sotto-un-altra-luce"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/museo-sotto-un-altra-luce?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/museo-sotto-un-altra-luce?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/un-museo-da-paura",
+      "viewport": 1440,
+      "status": 200,
+      "title": "Un museo da paura | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/un-museo-da-paura",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/un-museo-da-paura"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/un-museo-da-paura?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/un-museo-da-paura?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/e-poesia",
+      "viewport": 1440,
+      "status": 200,
+      "title": "…e Poesia | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/e-poesia",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/e-poesia"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/e-poesia?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/e-poesia?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/montefoscolibri",
+      "viewport": 1440,
+      "status": 200,
+      "title": "Montefoscolibrì | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/montefoscolibri",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/montefoscolibri"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/montefoscolibri?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/montefoscolibri?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/concorso-letterario",
+      "viewport": 1440,
+      "status": 200,
+      "title": "Concorso letterario | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/concorso-letterario",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/concorso-letterario"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/concorso-letterario?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/concorso-letterario?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "keyboard": "skip link",
+      "viewport": 1440,
+      "focused": "skip-link"
+    },
+    {
+      "keyboard": "skip target",
+      "viewport": 1440,
+      "focused": "main-content"
+    },
+    {
+      "path": "/",
+      "viewport": 390,
+      "status": 200,
+      "title": "Museo della Civiltà Contadina di Montefoscoli e Casa Museo Vaccà Berlinghieri | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/museo",
+      "viewport": 390,
+      "status": 200,
+      "title": "Il Museo | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/museo",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/museo"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/museo?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/museo?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/casa-museo",
+      "viewport": 390,
+      "status": 200,
+      "title": "Casa Museo | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/casa-museo",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/casa-museo"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/casa-museo?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/casa-museo?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/galleria",
+      "viewport": 390,
+      "status": 200,
+      "title": "Galleria fotografica | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/galleria",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/galleria"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/galleria?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/galleria?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/contatti",
+      "viewport": 390,
+      "status": 200,
+      "title": "Contatti | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/contatti",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/contatti"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/contatti?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/contatti?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi",
+      "viewport": 390,
+      "status": 200,
+      "title": "Eventi | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/un-giorno-da-presepe",
+      "viewport": 390,
+      "status": 200,
+      "title": "Un giorno da presepe | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/un-giorno-da-presepe",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/un-giorno-da-presepe"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/un-giorno-da-presepe?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/un-giorno-da-presepe?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/museo-sotto-un-altra-luce",
+      "viewport": 390,
+      "status": 200,
+      "title": "Un museo sotto un’altra luce | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/museo-sotto-un-altra-luce",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/museo-sotto-un-altra-luce"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/museo-sotto-un-altra-luce?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/museo-sotto-un-altra-luce?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/un-museo-da-paura",
+      "viewport": 390,
+      "status": 200,
+      "title": "Un museo da paura | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/un-museo-da-paura",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/un-museo-da-paura"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/un-museo-da-paura?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/un-museo-da-paura?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/e-poesia",
+      "viewport": 390,
+      "status": 200,
+      "title": "…e Poesia | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/e-poesia",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/e-poesia"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/e-poesia?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/e-poesia?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/montefoscolibri",
+      "viewport": 390,
+      "status": 200,
+      "title": "Montefoscolibrì | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/montefoscolibri",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/montefoscolibri"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/montefoscolibri?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/montefoscolibri?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "path": "/eventi/concorso-letterario",
+      "viewport": 390,
+      "status": 200,
+      "title": "Concorso letterario | Museo Montefoscoli",
+      "h1": 1,
+      "main": 1,
+      "overflow": false,
+      "canonical": "https://museo.test/eventi/concorso-letterario",
+      "alternates": [
+        {
+          "lang": "it",
+          "url": "https://museo.test/eventi/concorso-letterario"
+        },
+        {
+          "lang": "en",
+          "url": "https://museo.test/eventi/concorso-letterario?lang=en"
+        },
+        {
+          "lang": "de",
+          "url": "https://museo.test/eventi/concorso-letterario?lang=de"
+        }
+      ],
+      "brokenImages": [],
+      "violations": []
+    },
+    {
+      "keyboard": "skip link",
+      "viewport": 390,
+      "focused": "skip-link"
+    },
+    {
+      "keyboard": "skip target",
+      "viewport": 390,
+      "focused": "main-content"
+    },
+    {
+      "language": "en",
+      "htmlLang": "en",
+      "eventsLink": "/eventi?lang=en"
+    },
+    {
+      "language": "de",
+      "htmlLang": "de",
+      "eventsLink": "/eventi?lang=de"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Automated axe scan plus targeted keyboard/DOM checks; not a full WCAG conformity assessment.",
+    "Editorial approval, image rights and Aruba hosting are not certified by this audit."
+  ],
+  "sitemap": {
+    "hasIndex": true,
+    "events": true,
+    "languages": true
+  }
+}

@@ -1,0 +1,102 @@
+import {test,expect} from '@playwright/test'
+const section = { id:10,title:'Storia aggiornata',body:'Testo CMS unico',excerpt:'',coverUrl:null,fieldLocales:{title:'de',body:'it',excerpt:'de'} }
+async function mock(page){
+ await page.route('**/api/v1/**',r=>r.fulfill({status:404,json:{data:null,error:{code:'not_found'}}}))
+ await page.route('**/api/v1/site-settings?**',r=>r.fulfill({json:{data:null,error:null}}))
+}
+test('published section replaces the static story and keeps null cover and field language',async({page})=>{
+ await mock(page)
+ await page.route('**/api/v1/page-sections/museo-storia?**',r=>r.fulfill({json:{data:section,error:null}}))
+ await page.goto('/museo?lang=de')
+ await expect(page.getByText('Testo CMS unico',{exact:true})).toHaveCount(1)
+ await expect(page.getByText('Testo CMS unico',{exact:true})).toHaveAttribute('lang','it')
+ await expect(page.locator('.customer-story img')).toHaveCount(0)
+ await expect(page.getByText(/Quando un’Amministrazione/)).toHaveCount(0)
+})
+test('custom empty carousel and gallery do not restore historical photos',async({page})=>{
+ await mock(page)
+ await page.route('**/api/v1/media-collections/**',r=>r.fulfill({json:{data:{mode:'custom',items:[]},error:null}}))
+ await page.goto('/')
+ await expect(page.locator('.customer-home-hero__photo')).toHaveCount(0)
+ await page.goto('/galleria')
+ await expect(page.locator('.gallery-item')).toHaveCount(0)
+ await expect(page.getByText('Nessuna fotografia pubblicata.')).toBeVisible()
+})
+test('out of order language responses cannot overwrite the requested language',async({page})=>{
+ await mock(page)
+ await page.route('**/api/v1/page-sections/museo-storia?**',async r=>{const lang=new URL(r.request().url()).searchParams.get('locale');if(lang==='it')await new Promise(resolve=>setTimeout(resolve,1500));await r.fulfill({json:{data:{...section,title:lang==='de'?'Aktueller Titel':'Vecchio titolo',body:lang==='de'?'Deutscher Inhalt':'Vecchio contenuto',fieldLocales:{title:lang,body:lang}},error:null}})})
+ await page.goto('/museo')
+ await page.locator('.lang-switcher__btn').click()
+ await page.getByRole('button',{name:/Deutsch/}).click()
+ await expect(page.getByText('Deutscher Inhalt',{exact:true})).toBeVisible()
+ await page.waitForTimeout(1700)
+ await expect(page.getByText('Vecchio contenuto',{exact:true})).toHaveCount(0)
+})
+test('shared settings are used in header footer and contact details',async({page})=>{
+ await mock(page)
+ await page.route('**/api/v1/site-settings?**',r=>r.fulfill({json:{data:{phone:'+39 333 1234567',email:'nuovo@example.com',facebook:'https://www.facebook.com/test',instagram:'https://www.instagram.com/test/',address:'Nuovo indirizzo',city:'Montefoscoli',openingNote:'Apertura aggiornata',summerHours:'11–13',winterHours:'12–14',lastEntryNote:'Ingresso aggiornato',weekdayNote:'Feriali aggiornati',fieldLocales:{}},error:null}}))
+ await page.goto('/contatti')
+ await expect(page.locator('header').getByRole('link',{name:'+39 333 1234567'})).toHaveCount(0)
+ await expect(page.locator('.topbar a')).toHaveAttribute('href','tel:+393331234567')
+ await expect(page.locator('footer a[href="mailto:nuovo@example.com"]')).toBeVisible()
+ await expect(page.locator('.contact-details')).toContainText('Nuovo indirizzo')
+})
+test('known empty gallery remains empty when a later request fails',async({page})=>{
+ await mock(page)
+ let fail=false
+ await page.route('**/api/v1/media-collections/public-gallery?**',r=>{return !fail?r.fulfill({json:{data:{mode:'custom',items:[]},error:null}}):r.fulfill({status:503,json:{data:null,error:{code:'unavailable'}}})})
+ await page.goto('/galleria')
+ await expect(page.getByText('Nessuna fotografia pubblicata.')).toBeVisible()
+ fail=true
+ await page.locator('footer').getByRole('link',{name:'Il Museo',exact:true}).click()
+ await page.locator('footer').getByRole('link',{name:'Galleria',exact:true}).click()
+ await expect(page.getByText('Alcuni contenuti non sono disponibili. Riprova più tardi.')).toBeVisible()
+ await expect(page.locator('.gallery-item')).toHaveCount(0)
+})
+test('language remains in links and browser history',async({page})=>{
+ await mock(page)
+ await page.goto('/museo?lang=de')
+ await page.locator('footer').getByRole('link',{name:'Hausmuseum',exact:true}).click()
+ await expect(page).toHaveURL(/casa-museo\?lang=de/)
+ await expect(page.locator('html')).toHaveAttribute('lang','de')
+ await page.goBack()
+ await expect(page).toHaveURL(/museo\?lang=de/)
+ await expect(page.locator('html')).toHaveAttribute('lang','de')
+ await expect(page.locator('.customer-story')).toContainText('Wenn eine Gemeindeverwaltung')
+})
+test('unknown collections do not flash original photographs during a delayed custom response',async({page})=>{
+ await mock(page)
+ await page.route('**/api/v1/media-collections/**',async r=>{await new Promise(resolve=>setTimeout(resolve,1200));await r.fulfill({json:{data:{mode:'custom',items:[]},error:null}})})
+ await page.goto('/')
+ await expect(page.locator('.customer-home-hero')).toBeVisible()
+ await expect(page.locator('.customer-home-hero__photo')).toHaveCount(0)
+})
+test('an empty custom collection stays empty across a language change with API failure',async({page})=>{
+ await mock(page)
+ await page.route('**/api/v1/media-collections/public-gallery?**',r=>new URL(r.request().url()).searchParams.get('locale')==='it'?r.fulfill({json:{data:{mode:'custom',items:[]},error:null}}):r.fulfill({status:503,json:{data:null,error:{code:'unavailable'}}}))
+ await page.goto('/galleria')
+ await expect(page.getByText('Nessuna fotografia pubblicata.')).toBeVisible()
+ await page.locator('.lang-switcher__btn').click()
+ await page.getByRole('button',{name:/Deutsch/}).click()
+ await expect(page.getByText('Einige Inhalte sind nicht verfügbar. Bitte versuchen Sie es später erneut.')).toBeVisible()
+ await expect(page.locator('.gallery-item')).toHaveCount(0)
+})
+for(const previousMode of ['fallback','custom']) test(`newer slot configuration overrides an old ${previousMode} locale cache`,async({page})=>{
+ await mock(page)
+ let changed=false
+ const previous={mode:previousMode,items:previousMode==='custom'?[{id:1,url:'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7',alt:'Old photograph',altLocale:'en',category:'museum'}]:[]}
+ await page.route('**/api/v1/media-collections/public-gallery?**',r=>{
+  const lang=new URL(r.request().url()).searchParams.get('locale')
+  if(lang==='it'){changed=true;return r.fulfill({json:{data:{mode:'custom',items:[]},error:null}})}
+  return changed?r.fulfill({status:503,json:{data:null,error:{code:'unavailable'}}}):r.fulfill({json:{data:previous,error:null}})
+ })
+ await page.goto('/galleria?lang=en')
+ await expect(page.locator('.gallery-item')).toHaveCount(previousMode==='fallback'?0:1)
+ await page.locator('.lang-switcher__btn').click()
+ await page.getByRole('button',{name:/Italiano/}).click()
+ await expect(page.getByText('Nessuna fotografia pubblicata.')).toBeVisible()
+ await page.locator('.lang-switcher__btn').click()
+ await page.getByRole('button',{name:/English/}).click()
+ await expect(page.getByText('Some content is unavailable. Please try again later.')).toBeVisible()
+ await expect(page.locator('.gallery-item')).toHaveCount(0)
+})
