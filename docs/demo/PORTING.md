@@ -20,14 +20,24 @@ On an update request, identify selected entries and dependencies, port them to t
       "id": "DEV-DEMO-POLICY",
       "date": "2026-11-27",
       "summary": "Demo design, project tracking policy and porting audit",
-      "areas": ["AGENTS.md", "PROJECT_STATUS.md", "docs/demo/", "scripts/check-demo-porting*", "docs/superpowers/specs/2026-11-27-portable-windows-demo-design.md"],
-      "sourceCommits": [],
+      "areas": [
+        "AGENTS.md",
+        "PROJECT_STATUS.md",
+        "docs/demo/",
+        "scripts/check-demo-porting*",
+        "docs/superpowers/specs/2026-11-27-portable-windows-demo-design.md"
+      ],
+      "sourceCommits": [
+        "8aca13bf2e13ec0de7627355c79eb42bf003c01c",
+        "f0ff9abade4bb85286bf52126340bae381bb03f9"
+      ],
       "dependencies": [],
       "schemaMediaImpact": "none",
-      "status": "To be ported",
+      "status": "Ported",
       "authorizedRequest": "2026-11-27: Ok, implementa la demo",
-      "demoCommit": null,
-      "verification": "Pending initial demo implementation verification"
+      "demoCommit": "bcd4c38b0d0d2825729b95ecbdbb9ad19c81cad4",
+      "verification": "Windows 11 non elevated: native runtime, real Chrome flows, duplicate/normal stop/immediate stop, reset of six table digests and35 media hashes, crash/reset passed; Node audit5/5. Details on demo branch: docs/demo/2026-11-27-validation.md",
+      "demoArtifact": "release/demo/2026-11-27-final/MuseoDemo.exe"
     }
   ]
 }
