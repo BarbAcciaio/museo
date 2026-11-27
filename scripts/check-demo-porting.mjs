@@ -8,6 +8,8 @@ export function auditCommits(commits, ledger) {
   for (const entry of ledger.entries) {
     if (entries.has(entry.id)) throw new Error(`duplicate entry: ${entry.id}`)
     if (!['To be ported', 'Ported', 'Excluded'].includes(entry.status)) throw new Error(`invalid status: ${entry.status}`)
+    if (entry.status === 'Ported' && (!/^[a-f0-9]{40}$/.test(entry.demoCommit || '') || !entry.authorizedRequest?.trim() || !entry.verification?.trim())) throw new Error(`Missing porting evidence: ${entry.id}`)
+    if (entry.status === 'Excluded' && !entry.exclusionDecision?.trim()) throw new Error(`Missing exclusion decision: ${entry.id}`)
     entries.set(entry.id, entry)
   }
   return commits.filter(commit => {

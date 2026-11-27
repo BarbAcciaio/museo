@@ -21,3 +21,8 @@ test('unknown status or duplicate identifiers fails explicitly', () => {
   assert.throws(()=>auditCommits([], {entries:[{...entry,status:'done'}]}), /status/)
   assert.throws(()=>auditCommits([], {entries:[entry,entry]}), /duplicate/)
 })
+test('ported and excluded states require recorded evidence and authorization', () => {
+  assert.throws(()=>auditCommits([], {entries:[{...entry,status:'Ported'}]}), /evidence/)
+  assert.throws(()=>auditCommits([], {entries:[{...entry,status:'Excluded'}]}), /decision/)
+  assert.deepEqual(auditCommits([], {entries:[{...entry,status:'Ported',authorizedRequest:'User request',demoCommit:hash,verification:'Native reset checks passed'}]}), [])
+})
