@@ -2,6 +2,6 @@
 services:
   package-web:
     volumes:
-      - ${MUSEO_RELEASE_DIR:-../release/aruba/2026-11-24-features-complete/ftp}:/var/www/html
+      - ${MUSEO_RELEASE_DIR:-../release/aruba/2026-11-26-media-metadata/ftp}:/var/www/html
     environment:
       SITE_URL: https://museo.test

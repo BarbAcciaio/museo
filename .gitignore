@@ -12,6 +12,7 @@ dist
 dist-ssr
 *.local
 test-results
+test-results-admin
 backend/vendor
 backend/.phpunit.cache
 backend/config/local.php

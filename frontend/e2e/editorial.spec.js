@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from './admin-fixtures'
 
 test('published legal text replaces the default privacy content', async ({ page }) => {
   await page.route('**/api/v1/legal/privacy?**', route => route.fulfill({ json: { data: { id: 7, title: 'Informativa aggiornata', body: 'Testo legale approvato.' }, error: null } }))

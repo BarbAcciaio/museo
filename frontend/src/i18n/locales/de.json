@@ -346,6 +346,7 @@
       "media": "Bildbibliothek",
       "mediaInfo": "Laden Sie jedes Bild nur einmal hoch. Die Freigabe stellt es für die Website bereit; Zuweisungen bestimmen, wo es erscheint. Kategorien ordnen die Bibliothek.",
       "mediaLoad": "Bildbibliothek konnte nicht geladen werden.",
+      "mediaSaveError": "Die Bilddetails konnten nicht gespeichert werden. Prüfe die Texte (maximal 255 Zeichen) und versuche es erneut. Deine Änderungen bleiben im Formular.",
       "mediaStateError": "Status konnte nicht geändert werden.",
       "mediaDeleteError": "Bild konnte nicht gelöscht werden. Prüfen Sie die Verwendung.",
       "mediaDeleteConfirm": "Dieses Bild löschen?",
@@ -378,10 +379,38 @@
       "events": "Veranstaltungen",
       "pages": "Seiten und Inhalte",
       "media": "Bilder",
-      "settings": "Einstellungen"
+      "settings": "Einstellungen",
+      "collections": "Sammlungen und Hintergründe",
+      "content": "Weitere Inhalte und Rechtstexte"
     },
     "unsaved": "Es gibt ungespeicherte Änderungen. Möchten Sie diese verwerfen?",
-    "saved": "Änderungen gespeichert."
+    "saved": "Änderungen gespeichert.",
+    "ui": {
+      "name": "Name",
+      "actions": "Aktionen",
+      "view": "Details",
+      "preview": "Vorschau",
+      "backToList": "Zurück zur Liste",
+      "empty": "Keine Einträge vorhanden.",
+      "destination": "Ziel",
+      "notFound": "Eintrag nicht gefunden. Kehren Sie zur Liste zurück und wählen Sie einen verfügbaren Eintrag.",
+      "advanced": "Datum, Reihenfolge und optionale Einstellungen",
+      "images": "Optionale Bilder",
+      "seo": "Suchmaschinen und Barrierefreiheit (optional)",
+      "translations": "Optionale Übersetzungen",
+      "translation": "Übersetzung {{language}} (optional)",
+      "slugHelp": "Pflichtfeld: Kleinbuchstaben, Zahlen und Bindestriche verwenden, zum Beispiel museumsfest.",
+      "altHelp": "Pflichtfeld: Beschreiben Sie das Bild für Menschen, die es nicht sehen können.",
+      "defaultContent": "Es wurden keine eigenen Inhalte gespeichert. Die Website verwendet die Originaltexte; erstellen Sie einen Inhalt, um sie zu ersetzen.",
+      "guide": {
+        "mediaEdit": "Bearbeite Titel, Kategorie und Alternativtexte. Der italienische Alternativtext ist erforderlich; Titel und Übersetzungen sind optional. Änderungen gelten überall, wo dieses Bild verwendet wird.",
+        "event": "Pflichtfelder: Kurzadresse, Kategorie und italienischer Titel. Alle anderen Felder sind optional. Fehlende Übersetzungen verwenden Italienisch. Als Entwurf vorbereiten oder Veröffentlicht wählen, um den Inhalt auf der Website anzuzeigen.",
+        "content": "Pflichtfelder: italienischer Titel und Kurzadresse bei neuen freien Inhalten. Die Adresse der Website-Seiten ist bereits eingerichtet. Weitere Felder sind optional; fehlende Übersetzungen verwenden Italienisch.",
+        "media": "Pflichtfelder: Bilddatei und italienischer Alternativtext. Titel und Übersetzungen sind optional. JPEG, PNG oder WebP; maximal 8 MB. Nach dem Hochladen das Bild auf seiner Bearbeitungsseite freigeben, um es auf der Website zu verwenden.",
+        "settings": "Pflichtfelder: Telefon, E-Mail und alle italienischen Texte. Soziale Links und Übersetzungen sind optional. Entwurf zum Vorbereiten oder Veröffentlicht zur Anzeige auf der Website wählen."
+      },
+      "search": "Liste durchsuchen"
+    }
   },
   "media": {
     "choose": "Bilder auswählen",

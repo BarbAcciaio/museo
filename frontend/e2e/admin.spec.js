@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test } from './admin-fixtures'
 
 test('admin route signs in and out through the same-origin API', async ({ page }) => {
   let authenticated = false

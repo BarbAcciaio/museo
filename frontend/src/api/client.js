@@ -55,6 +55,7 @@ export const mediaApi = {
   list: () => request('/admin/media'),
   publicList: (locale) => request(`/media?locale=${encodeURIComponent(locale)}`),
   upload: (body, csrfToken) => request('/admin/media', { method: 'POST', headers: { 'X-CSRF-Token': csrfToken }, body }),
+  update: (id, metadata, csrfToken) => request(`/admin/media/${id}`, { method: 'PATCH', headers: { 'X-CSRF-Token': csrfToken }, body: JSON.stringify(metadata) }),
   approve: (id, approved, csrfToken) => request(`/admin/media/${id}`, { method: 'PATCH', headers: { 'X-CSRF-Token': csrfToken }, body: JSON.stringify({ approved }) }),
   remove: (id, csrfToken) => request(`/admin/media/${id}`, { method: 'DELETE', headers: { 'X-CSRF-Token': csrfToken }, body: '{}' }),
 }

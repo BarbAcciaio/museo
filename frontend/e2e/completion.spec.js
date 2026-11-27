@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from './admin-fixtures'
 const pixel='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'
 const event={id:710,slug:'laboratorio-libero',category:'laboratori',title:'Caffè e tradizioni',excerpt:'Un incontro aperto',body:'Storie del territorio',location:'Montefoscoli',fieldLocales:{title:'it',body:'it',excerpt:'it'},coverUrl:null}
 async function setup(page) {

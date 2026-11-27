@@ -186,11 +186,10 @@ try {
         $id = (int) $matches[1];
         if ($request->method() === 'PATCH') {
             $body = $request->json() ?? [];
-            if (!isset($body['approved']) || !is_bool($body['approved'])) apiError(422, 'invalid_input', 'Stato non valido.');
-            try { $updated = $media->setApproved($id, $body['approved']); }
+            try { $updated = $media->update($id, $body); }
             catch (InvalidArgumentException $e) { apiError(422, 'invalid_input', $e->getMessage()); }
             if (!$updated) apiError(404, 'not_found', 'Immagine non trovata.');
-            Response::json(200, ['data' => $media->find($id), 'error' => null])->send();
+            Response::json(200, ['data' => $updated, 'error' => null])->send();
         }
         if ($request->method() === 'DELETE') {
             try { $deleted = $media->delete($id); }

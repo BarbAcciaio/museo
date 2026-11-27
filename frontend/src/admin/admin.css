@@ -66,3 +66,53 @@ html:has(.admin-shell) { scroll-behavior: auto; }
 .admin-panel { overflow-wrap: anywhere; }
 .admin-event-form__actions { flex-wrap: wrap; }
 @media(max-width:600px) { .admin-panel { padding: 1rem; } .admin-events__header { flex-wrap: wrap; } }
+
+/* One operation per page; controls share the same spacing and alignment. */
+.admin-events { width: 100%; margin-top: 1rem; }
+.admin-toolbar, .admin-row-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+.admin-toolbar { justify-content: space-between; margin-bottom: 1.25rem; }
+.admin-toolbar h2, .admin-toolbar h3 { margin: 0; }
+.admin-panel label { margin: 0; font-weight: 600; }
+.admin-panel label small { font-weight: 400; line-height: 1.5; color: #54574b; }
+.admin-panel input, .admin-panel select, .admin-panel textarea { box-sizing: border-box; }
+.admin-panel input[type="checkbox"] { width: 1.2rem; min-height: 1.2rem; height: 1.2rem; margin: 0; flex-shrink: 0; }
+.admin-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); align-items: end; gap: 1rem; margin-block: 1rem 1.5rem; }
+.admin-event-form { gap: 1.5rem; margin-top: 0; border-top: 0; padding-top: 0; }
+.admin-form-guide { padding: 1rem; margin: 0; border-left: .25rem solid #78601f; background: #f8f5eb; line-height: 1.65; }
+.admin-disclosure { border: 1px solid #cbc7bc; border-radius: .5rem; padding: 1rem; min-width: 0; }
+.admin-disclosure > summary { font-weight: 700; cursor: pointer; padding: .25rem; }
+.admin-disclosure[open] > summary { margin-bottom: 1rem; }
+.admin-field-group, .admin-translation { display: grid; gap: 1.25rem; }
+.admin-form-fields { display: grid; gap: 1.5rem; border: 0; padding: 0; margin: 0; min-width: 0; }
+.admin-field-group > *, .admin-table-scroll, .admin-record, .media-picker__card { min-width: 0; }
+.admin-field-group > fieldset, .admin-event-form > fieldset { min-width: 0; }
+.admin-table-scroll { width: 100%; max-width: 100%; overflow-x: auto; border: 1px solid #cbc7bc; border-radius: .5rem; margin-block: 1rem; }
+.admin-table { width: 100%; min-width: 40rem; border-collapse: collapse; text-align: left; font-size: .95rem; }
+.admin-table caption { text-align: left; font-weight: 700; padding: 1rem; }
+.admin-table-search { max-width: 26rem; margin-top: 1rem !important; }
+.admin-table th, .admin-table td { padding: 1rem; vertical-align: top; border-top: 1px solid #dedbd2; overflow-wrap: anywhere; }
+.admin-table thead th { min-width: 6rem; overflow-wrap: normal; }
+.admin-table thead { background: #f5f3ec; }
+.admin-table tbody th { font-weight: 600; }
+.admin-table-scroll > p { padding: 1rem; }
+.admin-record { padding: 1.25rem; border: 1px solid #cbc7bc; border-radius: .5rem; }
+.admin-record dl { display: grid; gap: 1rem; }
+.admin-record dl > div { display: grid; grid-template-columns: minmax(8rem, 1fr) 2fr; gap: 1rem; }
+.admin-record dt { font-weight: 700; }
+.admin-record dd { margin: 0; white-space: pre-wrap; }
+.admin-record section { border-top: 1px solid #dedbd2; padding-block: 1rem; }
+.admin-prose { white-space: pre-wrap; }
+.admin-image-dialog { box-sizing: border-box; width: min(60rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 1.25rem; border: 1px solid #cbc7bc; border-radius: .75rem; background: #fff; color: #222; overflow: auto; }
+.admin-image-dialog::backdrop { background: rgb(0 0 0 / 70%); }
+.admin-image-dialog img { display: block; max-width: 100%; max-height: 70dvh; width: auto; height: auto; margin-inline: auto; object-fit: contain; }
+.admin-image-dialog button { min-height: 2.75rem; padding: .5rem 1rem; cursor: pointer; }
+.media-picker__card { display: grid; gap: .35rem; align-content: start; }
+.media-picker__card > button { width: 100%; }
+.admin-event-form__actions { position: sticky; bottom: 0; background: #fff; padding-block: .85rem; border-top: 1px solid #dedbd2; z-index: 1; }
+@media(max-width:600px) {
+  .admin-shell { padding: .5rem; }
+  .admin-record dl > div { grid-template-columns: 1fr; gap: .25rem; }
+  .admin-table th, .admin-table td { padding: .65rem; }
+  .admin-row-actions { min-width: 7rem; }
+  .admin-row-actions button { width: 100%; }
+}

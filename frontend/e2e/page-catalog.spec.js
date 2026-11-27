@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test'
+import {test,expect} from './admin-fixtures'
 test('catalog opens a structural page editor without asking for a slug',async({page})=>{
   await page.route('**/api/v1/admin/**',r=>r.fulfill({json:{data:[],error:null}}))
   await page.route('**/api/v1/auth/session',r=>r.fulfill({json:{data:{authenticated:true,role:'admin',csrfToken:'test-token'},error:null}}))
@@ -6,8 +6,8 @@ test('catalog opens a structural page editor without asking for a slug',async({p
   let saved
   await page.route('**/api/v1/admin/pages',r=>{if(r.request().method()==='POST'){saved=r.request().postDataJSON();return r.fulfill({json:{data:{id:20,...saved},error:null}})}return r.fulfill({json:{data:[],error:null}})})
   await page.goto('/amministrazione?area=pages')
-  await page.getByRole('button',{name:'Galleria fotografica',exact:true}).click()
-  await expect(page.getByLabel('Indirizzo breve',{exact:true})).toHaveAttribute('readonly','')
+  await page.getByRole('row').filter({hasText:'Galleria fotografica'}).getByRole('button',{name:'Modifica',exact:true}).click()
+  await expect(page.getByLabel('Indirizzo breve',{exact:true})).toHaveCount(0)
   await page.getByLabel('Titolo IT',{exact:true}).fill('Introduzione aggiornata')
   await page.getByLabel('Testo IT',{exact:true}).fill('Introduzione della galleria')
   await page.getByRole('button',{name:'Salva contenuto'}).click()
@@ -22,8 +22,8 @@ test('catalog reuses a historical alias and updates it without creating another 
  let updated
  await page.route('**/api/v1/admin/pages/7',r=>{expect(r.request().method()).toBe('PATCH');updated=r.request().postDataJSON();return r.fulfill({json:{data:{...item,...updated},error:null}})})
  await page.goto('/amministrazione?area=pages')
- await page.getByRole('button',{name:'Museo — storia',exact:true}).click()
- await expect(page.getByLabel('Indirizzo breve',{exact:true})).toHaveValue('museo')
+ await page.getByRole('row').filter({hasText:'Museo — storia'}).getByRole('button',{name:'Modifica',exact:true}).click()
+ await expect(page.getByLabel('Indirizzo breve',{exact:true})).toHaveCount(0)
  await page.getByLabel('Testo IT',{exact:true}).fill('Testo sostitutivo')
  await page.getByRole('button',{name:'Salva contenuto'}).click()
  await expect.poll(()=>updated?.slug).toBe('museo')
@@ -35,8 +35,9 @@ test('partial German body is saved even when its title is left untranslated',asy
  let saved
  await page.route('**/api/v1/admin/pages',r=>{if(r.request().method()==='POST'){saved=r.request().postDataJSON();return r.fulfill({json:{data:{id:71,...saved},error:null}})}return r.fulfill({json:{data:[],error:null}})})
  await page.goto('/amministrazione?area=pages')
- await page.getByRole('button',{name:'Museo — storia',exact:true}).click()
+ await page.getByRole('row').filter({hasText:'Museo — storia'}).getByRole('button',{name:'Modifica',exact:true}).click()
  await page.getByLabel('Titolo IT',{exact:true}).fill('Titolo italiano')
+ await page.getByText('Traduzione Deutsch (facoltativa)',{exact:true}).click()
  await page.getByLabel('Testo DE',{exact:true}).fill('Nur deutscher Text')
  await page.getByRole('button',{name:'Salva contenuto'}).click()
  await expect.poll(()=>saved?.translations.de?.body).toBe('Nur deutscher Text')

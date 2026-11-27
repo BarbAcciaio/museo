@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { useBlocker, useLocation, useNavigate } from 'react-router-dom'
 import { authApi } from '../api/client'
 import EventsAdmin from './EventsAdmin'
 import EditorialAdmin from './EditorialAdmin'
@@ -8,24 +9,54 @@ import AdminLanguageSelect from './AdminLanguageSelect'
 import PageCatalogAdmin from './PageCatalogAdmin'
 import SiteSettingsAdmin from './SiteSettingsAdmin'
 import { UnsavedContext } from './UnsavedContext'
+import { AdminNavigation, adminAreas, readAdminRoute } from './AdminNavigation'
+import CollectionsAdmin from './CollectionsAdmin'
 import './admin.css'
 
 function AdminApp() {
   const { t } = useTranslation()
-  const areas = ['events', 'pages', 'media', 'settings']
-  const fromUrl = () => { const value = new URLSearchParams(window.location.search).get('area'); return areas.includes(value) ? value : 'events' }
-  const [area, setArea] = useState(fromUrl)
+  const location = useLocation()
+  const routerNavigate = useNavigate()
+  const routeKey = JSON.stringify(readAdminRoute(location.search))
+  const route = useMemo(() => JSON.parse(routeKey), [routeKey])
+  const area = route.area
+  const activeRoute = useRef(route)
+  const skipBlock = useRef(false)
+  activeRoute.current = route
   const dirty = useRef(new Set())
   const register = useCallback((id, changed) => { if (changed) dirty.current.add(id); else dirty.current.delete(id) }, [])
   const confirmLeave = useCallback(() => dirty.current.size === 0 || window.confirm(t('admin.unsaved')), [t])
   const guard = useMemo(() => ({ register, confirmLeave }), [register, confirmLeave])
+  const blocker = useBlocker(({ currentLocation, nextLocation }) => {
+    if (skipBlock.current || dirty.current.size === 0) return false
+    return currentLocation.pathname !== nextLocation.pathname || JSON.stringify(readAdminRoute(currentLocation.search)) !== JSON.stringify(readAdminRoute(nextLocation.search))
+  })
+  useEffect(() => {
+    if (blocker.state === 'blocked') {
+      if (confirmLeave()) blocker.proceed()
+      else blocker.reset()
+    }
+  }, [blocker, confirmLeave])
   useEffect(() => {
     const unload = event => { if (dirty.current.size) { event.preventDefault(); event.returnValue = '' } }
-    const pop = () => { if (confirmLeave()) setArea(fromUrl()); else { const url = new URL(window.location.href); url.searchParams.set('area', area); window.history.pushState(window.history.state, '', url) } }
-    window.addEventListener('beforeunload', unload); window.addEventListener('popstate', pop)
-    return () => { window.removeEventListener('beforeunload', unload); window.removeEventListener('popstate', pop) }
-  })
-  function changeArea(next) { if (next === area || !confirmLeave()) return; const url = new URL(window.location.href); url.searchParams.set('area', next); window.history.pushState(window.history.state, '', url); setArea(next) }
+    window.addEventListener('beforeunload', unload)
+    return () => window.removeEventListener('beforeunload', unload)
+  }, [])
+  function navigate(patch, { force = false, replace = false } = {}) {
+    // A completed request from a page already left must not replace a newer draft.
+    if (activeRoute.current !== route) return false
+    const next = { ...route, ...patch }
+    const url = new URL(window.location.href)
+    for (const key of ['area', 'view', 'id', 'type', 'slot']) {
+      if (!next[key] || (key === 'view' && next[key] === 'list')) url.searchParams.delete(key)
+      else url.searchParams.set(key, next[key])
+    }
+    skipBlock.current = force
+    routerNavigate(`${url.pathname}${url.search}${url.hash}`, { replace })
+    skipBlock.current = false
+    return true
+  }
+  function changeArea(next) { if (next !== area) navigate({ area: next, view: 'list', id: '', slot: '', type: 'pages' }) }
   const [session, setSession] = useState(null)
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -60,6 +91,7 @@ function AdminApp() {
     setBusy(true)
     try {
       await authApi.logout(session.csrfToken)
+      dirty.current.clear()
       setSession({ authenticated: false })
     } catch {
       setError(t('admin.logoutError'))
@@ -76,13 +108,17 @@ function AdminApp() {
           <h1 id="admin-title">{t('admin.title')}</h1><AdminLanguageSelect />
           <p>{t('admin.welcome')}</p>
           <nav className="admin-nav" aria-label={t('admin.navigation')}>
-            {areas.map(key => <button type="button" key={key} aria-current={area === key ? 'page' : undefined} onClick={() => changeArea(key)}>{t(`admin.areas.${key}`)}</button>)}
+            {adminAreas.map(key => <button type="button" key={key} aria-current={area === key ? 'page' : undefined} onClick={() => changeArea(key)}>{t(`admin.areas.${key}`)}</button>)}
           </nav>
           <UnsavedContext.Provider value={guard}>
+          <AdminNavigation.Provider value={{ route, navigate }}>
             {area === 'events' && <EventsAdmin csrfToken={session.csrfToken} />}
-            {area === 'pages' && <><PageCatalogAdmin csrfToken={session.csrfToken} /><details><summary>{t('cms.generic')}</summary><EditorialAdmin csrfToken={session.csrfToken} /></details></>}
+            {area === 'pages' && <PageCatalogAdmin csrfToken={session.csrfToken} />}
             {area === 'media' && <MediaAdmin csrfToken={session.csrfToken} />}
+            {area === 'collections' && <CollectionsAdmin csrfToken={session.csrfToken} />}
+            {area === 'content' && <EditorialAdmin csrfToken={session.csrfToken} />}
             {area === 'settings' && <SiteSettingsAdmin csrfToken={session.csrfToken} />}
+          </AdminNavigation.Provider>
           </UnsavedContext.Provider>
           {error && <p className="admin-error" role="alert">{error}</p>}
           <button type="button" onClick={handleLogout} disabled={busy}>{t('admin.logout')}</button>

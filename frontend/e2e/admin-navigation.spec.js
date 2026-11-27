@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from './admin-fixtures'
 
 async function admin(page) {
   await page.route('**/api/v1/admin/**', route => route.fulfill({json:{data:[],error:null}}))
@@ -46,6 +46,7 @@ test('event gallery save can be retried without creating a second event',async({
  await page.getByLabel('Indirizzo breve',{exact:true}).fill('retry-evento')
  await page.getByRole('combobox',{name:'Categoria',exact:true}).fill('laboratorio-libero')
  await page.getByLabel('Titolo (italiano)',{exact:true}).fill('Retry')
+ await page.getByText('Immagini facoltative',{exact:true}).click()
  await page.getByRole('group',{name:'Galleria dell’evento',exact:true}).getByRole('button',{name:'Galleria Foto',exact:true}).click()
  await page.getByRole('button',{name:'Salva',exact:true}).click()
  await expect(page.getByRole('alert')).toBeVisible()
@@ -59,7 +60,7 @@ test('image collection picker saves ordered assignments independently and guards
  await page.route('**/api/v1/admin/media',r=>r.fulfill({json:{data:items,error:null}}))
  const collections={'home-carousel':{mode:'fallback',mediaIds:[],items:[]},'public-gallery':{mode:'custom',mediaIds:[1],items:[items[0]]}}
  await page.route('**/api/v1/admin/media-collections/*',r=>{const slot=r.request().url().split('/').at(-1);if(r.request().method()==='PUT'){expect(r.request().headers()['x-csrf-token']).toBe('test-token');collections[slot]={...r.request().postDataJSON(),items:[]}}return r.fulfill({json:{data:collections[slot],error:null}})})
- await page.goto('/amministrazione?area=media')
+ await page.goto('/amministrazione?area=collections&view=edit&slot=home-carousel')
  const carousel=page.getByRole('heading',{name:'Carousel Home',exact:true}).locator('..')
  await carousel.getByLabel('Fotografie da mostrare').selectOption('custom')
  await carousel.getByRole('button',{name:'Prima foto Prima',exact:true}).click()
@@ -74,7 +75,7 @@ test('image collection picker saves ordered assignments independently and guards
 test('settings editor preserves fields and identifies validation errors',async({page})=>{
  await admin(page)
  await page.route('**/api/v1/admin/site-settings',r=>r.request().method()==='PUT'?r.fulfill({status:422,json:{data:null,error:{code:'validation_failed',fields:{email:'Invalid'}}}}):r.fulfill({json:{data:{},error:null}}))
- await page.goto('/amministrazione?area=settings')
+ await page.goto('/amministrazione?area=settings&view=edit')
  await page.getByLabel('Email',{exact:true}).fill('changed@example.com')
  await page.getByRole('button',{name:'Salva',exact:true}).click()
  await expect(page.getByLabel('Email',{exact:true})).toHaveValue('changed@example.com')
@@ -98,7 +99,7 @@ test('saving only an event title does not overwrite another editors gallery',asy
 test('admin can change language without losing an unsaved settings draft',async({page})=>{
  await admin(page)
  await page.route('**/api/v1/admin/site-settings',r=>r.fulfill({json:{data:{},error:null}}))
- await page.goto('/amministrazione?area=settings')
+ await page.goto('/amministrazione?area=settings&view=edit')
  await page.getByLabel('Email',{exact:true}).fill('unsaved@example.com')
  await page.getByLabel('Cambia lingua',{exact:true}).selectOption('de')
  await expect(page.getByRole('heading',{name:'Gemeinsame Kontaktdaten und Öffnungszeiten'})).toBeVisible()
@@ -111,11 +112,15 @@ test('library usages refresh after assigning an image without leaving the area',
  await page.route('**/api/v1/admin/media',r=>r.fulfill({json:{data:[item],error:null}}))
  await page.route('**/api/v1/admin/media-collections/*',r=>{if(r.request().method()==='PUT')item.usages=[{type:'media_collection',slug:'home-carousel',role:'gallery',contentId:2}];return r.fulfill({json:{data:{mode:'custom',mediaIds:[],items:[]},error:null}})})
  await page.goto('/amministrazione?area=media')
- const row=page.locator('.admin-event-list li').first()
+ const row=page.getByRole('row').filter({hasText:'Prima'}).first()
  await expect(row).toContainText('Non assegnata')
+ await page.getByRole('navigation').getByRole('button',{name:'Raccolte e sfondi',exact:true}).click()
+ await page.getByRole('row').filter({hasText:'Carousel Home'}).getByRole('button',{name:'Modifica',exact:true}).click()
  const carousel=page.getByRole('heading',{name:'Carousel Home',exact:true}).locator('..')
  await carousel.getByRole('button',{name:'Prima foto Prima',exact:true}).click()
  await carousel.getByRole('button',{name:'Salva',exact:true}).click()
+ await expect(carousel.getByRole('status')).toBeVisible()
+ await page.getByRole('navigation').getByRole('button',{name:'Immagini',exact:true}).click()
  await expect(row).toContainText('home-carousel')
  await expect(row).not.toContainText('Non assegnata')
 })

@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from './admin-fixtures';
 
 test('public pages expose one main landmark for assistive navigation', async ({ page }) => {
   for (const path of ['/', '/museo', '/casa-museo', '/galleria', '/contatti', '/eventi/un-museo-da-paura']) {

@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { createBrowserRouter, createRoutesFromElements, Outlet, Route, RouterProvider } from 'react-router-dom'
 import { lazy, Suspense } from 'react'
 import LanguageSync from './i18n/LanguageSync'
 import Layout from './components/Layout/Layout'
@@ -13,11 +13,12 @@ const Contact = lazy(() => import('./pages/Contact'))
 const AdminApp = lazy(() => import('./admin/AdminApp'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
-function App() {
-  return (
-    <BrowserRouter><LanguageSync />
-      <Suspense fallback={<p role="status">…</p>}>
-      <Routes>
+function RootLayout() {
+  return <><LanguageSync /><Suspense fallback={<p role="status">…</p>}><Outlet /></Suspense></>
+}
+
+const router = createBrowserRouter(createRoutesFromElements(
+      <Route element={<RootLayout />}>
         <Route path="/amministrazione" element={<AdminApp />} />
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
@@ -29,10 +30,11 @@ function App() {
           <Route path="contatti" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Route>
-      </Routes>
-      </Suspense>
-    </BrowserRouter>
-  )
+      </Route>
+))
+
+function App() {
+  return <RouterProvider router={router} />
 }
 
 export default App

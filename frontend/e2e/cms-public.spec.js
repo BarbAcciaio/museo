@@ -1,4 +1,4 @@
-import {test,expect} from '@playwright/test'
+import {test,expect} from './admin-fixtures'
 const section = { id:10,title:'Storia aggiornata',body:'Testo CMS unico',excerpt:'',coverUrl:null,fieldLocales:{title:'de',body:'it',excerpt:'de'} }
 async function mock(page){
  await page.route('**/api/v1/**',r=>r.fulfill({status:404,json:{data:null,error:{code:'not_found'}}}))

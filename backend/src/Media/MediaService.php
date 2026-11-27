@@ -69,11 +69,38 @@ final class MediaService
 
     public function setApproved(int $id, bool $approved): bool
     {
-        $item = $this->find($id);
-        if (!$item) return false;
-        if ($approved && trim($item['alt_it']) === '') throw new \InvalidArgumentException('Il testo alternativo italiano è obbligatorio.');
-        $q = $this->db->prepare('UPDATE media SET approved=? WHERE id=?'); $q->execute([(int) $approved, $id]);
-        return true;
+        return $this->update($id, ['approved' => $approved]) !== null;
+    }
+
+    public function update(int $id, array $input): ?array
+    {
+        $textFields = ['title', 'alt_it', 'alt_en', 'alt_de', 'category'];
+        if (!$input || array_diff(array_keys($input), [...$textFields, 'approved'])) throw new \InvalidArgumentException('Campi immagine non validi.');
+        foreach ($textFields as $field) {
+            if (!array_key_exists($field, $input)) continue;
+            if (!is_string($input[$field])) throw new \InvalidArgumentException('I testi immagine devono essere stringhe.');
+            $input[$field] = trim($input[$field]);
+            if (preg_match('/^.{0,255}$/usD', $input[$field]) !== 1) throw new \InvalidArgumentException('Ogni testo immagine può contenere al massimo 255 caratteri.');
+        }
+        if (array_key_exists('approved', $input) && !is_bool($input['approved'])) throw new \InvalidArgumentException('Stato non valido.');
+        if (isset($input['category']) && !in_array($input['category'], ['museum', 'eventi', 'presepe', 'casa', 'hero'], true)) throw new \InvalidArgumentException('Categoria immagine non valida.');
+        $this->db->beginTransaction();
+        try {
+            $lock = $this->db->prepare('SELECT * FROM media WHERE id=? FOR UPDATE');
+            $lock->execute([$id]);
+            $item = $lock->fetch(PDO::FETCH_ASSOC);
+            if (!$item) { $this->db->rollBack(); return null; }
+            $next = array_replace($item, $input);
+            if ((array_intersect(array_keys($input), $textFields) || $next['approved']) && trim($next['alt_it']) === '') throw new \InvalidArgumentException('Il testo alternativo italiano è obbligatorio.');
+            $q = $this->db->prepare('UPDATE media SET title=?,alt_it=?,alt_en=?,alt_de=?,category=?,approved=? WHERE id=?');
+            $q->execute([$next['title'], $next['alt_it'], $next['alt_en'], $next['alt_de'], $next['category'], (int) $next['approved'], $id]);
+            $updated = $this->find($id);
+            $this->db->commit();
+            return $updated;
+        } catch (\Throwable $e) {
+            if ($this->db->inTransaction()) $this->db->rollBack();
+            throw $e;
+        }
     }
 
     public function publicItems(string $locale): array

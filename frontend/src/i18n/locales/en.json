@@ -346,6 +346,7 @@
       "media": "Image library",
       "mediaInfo": "Upload each image once. Approval makes it available to the site; assignments decide where it appears. Categories organise the library.",
       "mediaLoad": "Unable to load the image library.",
+      "mediaSaveError": "Could not save the image details. Check the text (maximum 255 characters) and try again. Your changes remain in the form.",
       "mediaStateError": "Unable to change the status.",
       "mediaDeleteError": "Unable to delete the image. Check whether it is in use.",
       "mediaDeleteConfirm": "Delete this image?",
@@ -378,10 +379,38 @@
       "events": "Events",
       "pages": "Pages and content",
       "media": "Images",
-      "settings": "Settings"
+      "settings": "Settings",
+      "collections": "Collections and backgrounds",
+      "content": "Other content and legal texts"
     },
     "unsaved": "You have unsaved changes. Discard them?",
-    "saved": "Changes saved."
+    "saved": "Changes saved.",
+    "ui": {
+      "name": "Name",
+      "actions": "Actions",
+      "view": "Details",
+      "preview": "Preview",
+      "backToList": "Back to list",
+      "empty": "No items available.",
+      "destination": "Destination",
+      "notFound": "Item not found. Return to the list to choose an available item.",
+      "advanced": "Dates, order and optional settings",
+      "images": "Optional images",
+      "seo": "Search engines and accessibility (optional)",
+      "translations": "Optional translations",
+      "translation": "{{language}} translation (optional)",
+      "slugHelp": "Required: use lowercase letters, numbers and hyphens, for example museum-festival.",
+      "altHelp": "Required: describe what the image shows for people who cannot see it.",
+      "defaultContent": "No custom content has been saved. The website uses the original text; create content to replace it.",
+      "guide": {
+        "mediaEdit": "Edit the title, category and alternative text. Italian alternative text is required; the title and translations are optional. Changes apply everywhere this image is used.",
+        "event": "Required fields: short address, category and Italian title. All other fields are optional. Missing translations use Italian. Save as a draft to prepare content; select Published to display it on the website.",
+        "content": "Required fields: Italian title and short address for new free content. Website pages already have a configured address. Other fields are optional; missing translations use Italian.",
+        "media": "Required fields: image file and Italian alternative text. Title and translations are optional. JPEG, PNG or WebP; maximum 8 MB. After uploading, approve the image in its editing page to use it on the website.",
+        "settings": "Required fields: phone, email and all Italian texts. Social links and translations are optional. Choose Draft to prepare the information or Published to display it on the website."
+      },
+      "search": "Search this list"
+    }
   },
   "media": {
     "choose": "Choose images",

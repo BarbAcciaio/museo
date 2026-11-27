@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from './admin-fixtures'
 import { Buffer } from 'node:buffer'
 
 test('administrator uploads and approves a photograph', async ({ page }) => {
@@ -13,11 +13,13 @@ test('administrator uploads and approves a photograph', async ({ page }) => {
     await route.fulfill({ json: { data: method === 'GET' ? items : items[0], error: null } })
   })
   await page.goto('/amministrazione?area=media')
+  await page.getByRole('button', { name: 'Carica immagine', exact: true }).click()
   await page.getByLabel('File immagine').setInputFiles({ name: 'foto.png', mimeType: 'image/png', buffer: Buffer.from('image') })
   await page.getByLabel('Titolo immagine').fill('Interno')
   await page.getByLabel('Testo alternativo italiano').fill('Sala')
   await page.getByRole('button', { name: 'Carica immagine' }).click()
   await expect(page.getByText('Interno', { exact: true })).toBeVisible()
+  await page.getByRole('button', { name: 'Modifica', exact: true }).click()
   await page.getByRole('button', { name: 'Approva' }).click()
   await expect(page.getByRole('button', { name: 'Ritira' })).toBeVisible()
 })

@@ -9,6 +9,50 @@ use PHPUnit\Framework\TestCase;
 
 final class MediaServiceTest extends TestCase
 {
+    public function testMetadataCanBeEditedWithoutChangingFileApprovalOrAssignments(): void
+    {
+        $db = Connection::fromConfig(Config::fromEnvironment()->database());
+        $db->beginTransaction();
+        try {
+            $db->prepare("INSERT INTO media (storage_name,mime_type,byte_size,width,height,title,alt_it,alt_en,alt_de,category,approved,source_url) VALUES (?,'image/png',10,2,2,'Prima','Interno','Interior','Innen','museum',1,'https://example.com/original.png')")
+                ->execute(['metadata-test-' . bin2hex(random_bytes(6)) . '.png']);
+            $id = (int) $db->lastInsertId();
+            // The update owns its transaction, just as an HTTP request does.
+            $db->commit();
+            $service = new MediaService($db, '/unused');
+            $before = $service->find($id);
+            $db->prepare("INSERT INTO content_items (type,slug,status,cover_media_id) VALUES ('event',?,'draft',?)")->execute(['metadata-test-' . $id, $id]);
+            $contentId = (int) $db->lastInsertId();
+            $updated = $service->update($id, ['title' => ' Nuovo titolo ', 'alt_it' => ' Sala del museo ', 'alt_en' => '', 'alt_de' => ' Museumssaal ', 'category' => 'casa']);
+            self::assertSame('Nuovo titolo', $updated['title']);
+            self::assertSame('Sala del museo', $updated['alt_it']);
+            self::assertSame('', $updated['alt_en']);
+            self::assertSame('Museumssaal', $updated['alt_de']);
+            self::assertSame('casa', $updated['category']);
+            foreach (['id','storageName','sourceUrl','mime','size','width','height','approved','url'] as $key) self::assertSame($before[$key], $updated[$key]);
+            $cover = $db->prepare('SELECT cover_media_id FROM content_items WHERE id=?');
+            $cover->execute([$contentId]);
+            self::assertSame($id, (int) $cover->fetchColumn());
+            $public = array_values(array_filter($service->publicItems('en'), fn ($item) => $item['id'] === $id));
+            self::assertSame('Sala del museo', $public[0]['alt']);
+            self::assertSame('Nuovo titolo', $public[0]['title']);
+            $partial = $service->update($id, ['title' => 'Solo titolo']);
+            self::assertSame('Museumssaal', $partial['alt_de']);
+            self::assertSame('Sala del museo', $partial['alt_it']);
+            foreach ([['alt_it' => ' '], ['title' => []], ['alt_en' => null], ['category' => 'bad'], ['title' => str_repeat('a', 256)], ['approved' => 'false'], ['storageName' => 'renamed.png'], []] as $invalid) {
+                try { $service->update($id, $invalid); self::fail('Invalid metadata accepted'); }
+                catch (\InvalidArgumentException) { self::assertSame($partial, $service->find($id)); }
+            }
+            self::assertSame(str_repeat('à', 255), $service->update($id, ['title' => str_repeat('à', 255)])['title']);
+            self::assertFalse($service->update($id, ['approved' => false])['approved']);
+            self::assertSame('Sala del museo', $service->find($id)['alt_it']);
+        } finally {
+            if ($db->inTransaction()) $db->rollBack();
+            if (isset($contentId)) $db->prepare('DELETE FROM content_items WHERE id=?')->execute([$contentId]);
+            if (isset($id)) $db->prepare('DELETE FROM media WHERE id=?')->execute([$id]);
+        }
+    }
+
     public function testJpegOrientationIsAppliedBeforeMetadataIsRemoved(): void
     {
         $db = Connection::fromConfig(Config::fromEnvironment()->database());

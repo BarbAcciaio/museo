@@ -149,6 +149,9 @@ Il 24 novembre il problema è stato riprodotto come POST media 500 con GD assent
 Dopo `npm --prefix frontend run build`, generare una cartella nuova con
 `node scripts/package-aruba.mjs --out release/aruba/NOME-RELEASE/ftp`.
 Il pacchetto verificato il 24 novembre è `2026-11-24-features-complete`.
+Il default Compose e il runtime 8081 sono stati aggiornati il 26 novembre a
+`2026-11-26-media-metadata`, che include la nuova amministrazione, l’azione Dettagli
+e la modifica di titolo, categoria e testi alternativi delle immagini.
 
 Per servirlo su `http://127.0.0.1:8081` senza riutilizzare una release obsoleta:
 
@@ -181,3 +184,48 @@ runner, eseguire una sola suite Playwright alla volta. Su errori `uv_cwd` del
 runner nell'ambiente montato, il collaudo è stato completato dalla CLI in `/tmp`,
 con config assoluta e directory `--output` separata. Non considerare riuscita
 una suite interrotta: fare riferimento all'ultimo esito completo.
+
+## Amministrazione riorganizzata (26 novembre 2026)
+
+Aprire `/amministrazione`. Le aree sono Eventi, Pagine e contenuti, Immagini,
+Raccolte e sfondi, Altri contenuti e testi legali, Impostazioni.
+
+- Gli elenchi mostrano griglie di dati con ricerca e azioni Dettagli e Modifica.
+  Nuovo evento, Nuovo contenuto e Carica immagine aprono pagine di creazione dedicate.
+- Le schede Dettagli presentano i dati senza moduli editabili. Anteprima apre
+  l'immagine in un dialog chiudibile con Chiudi o Escape; il focus torna al pulsante.
+- In modifica, la guida iniziale indica i campi obbligatori; italiano in evidenza,
+  traduzioni, immagini e opzioni SEO in sezioni apribili. Le pagine strutturali
+  mantengono automaticamente il loro indirizzo e gli alias storici.
+- Raccolte e sfondi consente di consultare o modificare una sola destinazione
+  per volta. Rimuovere un'assegnazione non elimina il file dalla libreria.
+- In Immagini → Modifica si possono salvare titolo, categoria e testi alternativi
+  IT/EN/DE. L'alt italiano è obbligatorio, le traduzioni sono facoltative; i testi
+  hanno un massimo di 255 caratteri. Salva apre la scheda Dettagli aggiornata.
+  Le modifiche valgono per tutti gli utilizzi della stessa immagine. Le azioni
+  Approva/Ritira ed Elimina restano disponibili; cambiare stato conserva i testi
+  ancora da salvare. File, URL e assegnazioni restano collegati alla stessa immagine.
+  Annulla e navigazione chiedono conferma per scartare una bozza; un errore di
+  salvataggio conserva i campi compilati.
+- I parametri `area`, `view`, `id`, `type`, `slot` mantengono la schermata al
+  reload. La lingua è indipendente; Indietro/Avanti, cambi area e logout chiedono
+  conferma se ci sono modifiche non salvate. Accettare l'abbandono scarta la bozza.
+
+Per verificare l'interfaccia compilata senza avviare PHP/MySQL o un server HTTP,
+con Google Chrome installato:
+
+```powershell
+cd frontend
+node node_modules/vite/bin/vite.js build
+node node_modules/@playwright/test/cli.js test --config playwright.admin.config.js
+```
+
+È disponibile anche `npm run test:admin`. La configurazione usa Chrome desktop
+e il viewport Pixel 5, servendo gli asset compilati tramite intercettazione delle
+richieste Playwright. Le risposte API sono fixture dei singoli scenari: verifica
+navigazione, moduli, payload, errori, dialog e alcune regressioni pubbliche; non
+certifica l'integrazione reale con PHP/MySQL, Firefox o il deploy.
+
+Le griglie scorrono orizzontalmente nel proprio contenitore su schermi stretti,
+conservando intestazioni leggibili e senza allargare la pagina. I controlli HTTP
+autenticati descritti sopra restano necessari per un nuovo collaudo integrato.

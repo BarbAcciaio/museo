@@ -346,6 +346,7 @@
       "media": "Libreria immagini",
       "mediaInfo": "Carica una sola copia di ogni immagine. L’approvazione la rende disponibile per il sito; le assegnazioni stabiliscono dove appare. La categoria organizza la libreria.",
       "mediaLoad": "Impossibile caricare la libreria immagini.",
+      "mediaSaveError": "Impossibile salvare i dettagli dell’immagine. Controlla i testi (massimo 255 caratteri) e riprova. Le modifiche restano nel modulo.",
       "mediaStateError": "Impossibile modificare lo stato.",
       "mediaDeleteError": "Impossibile eliminare l’immagine. Verifica che non sia utilizzata.",
       "mediaDeleteConfirm": "Eliminare questa immagine?",
@@ -378,10 +379,38 @@
       "events": "Eventi",
       "pages": "Pagine e contenuti",
       "media": "Immagini",
-      "settings": "Impostazioni"
+      "settings": "Impostazioni",
+      "collections": "Raccolte e sfondi",
+      "content": "Altri contenuti e testi legali"
     },
     "unsaved": "Ci sono modifiche non salvate. Vuoi abbandonarle?",
-    "saved": "Modifiche salvate."
+    "saved": "Modifiche salvate.",
+    "ui": {
+      "name": "Nome",
+      "actions": "Azioni",
+      "view": "Dettagli",
+      "preview": "Anteprima",
+      "backToList": "Torna all’elenco",
+      "empty": "Nessun elemento presente.",
+      "destination": "Destinazione",
+      "notFound": "Elemento non trovato. Torna all’elenco per scegliere un elemento disponibile.",
+      "advanced": "Date, ordine e opzioni facoltative",
+      "images": "Immagini facoltative",
+      "seo": "Motori di ricerca e accessibilità (facoltativi)",
+      "translations": "Traduzioni facoltative",
+      "translation": "Traduzione {{language}} (facoltativa)",
+      "slugHelp": "Obbligatorio: usa lettere minuscole, numeri e trattini, per esempio festa-del-museo.",
+      "altHelp": "Obbligatorio: descrivi ciò che mostra l’immagine, per chi non può vederla.",
+      "defaultContent": "Nessun contenuto personalizzato salvato. Il sito usa i testi originali; crea un contenuto per sostituirli.",
+      "guide": {
+        "mediaEdit": "Modifica titolo, categoria e testi alternativi. Il testo alternativo italiano è obbligatorio; titolo e traduzioni sono facoltativi. Le modifiche si applicano ovunque venga usata questa immagine.",
+        "event": "Campi obbligatori: indirizzo breve, categoria e titolo italiano. Gli altri campi sono facoltativi. Le traduzioni mancanti usano l’italiano. Salva come bozza per preparare il contenuto; scegli Pubblicato per mostrarlo sul sito.",
+        "content": "Campi obbligatori: titolo italiano e indirizzo breve per i nuovi contenuti liberi. Nelle pagine del sito l’indirizzo è già configurato. Gli altri campi sono facoltativi; le traduzioni mancanti usano l’italiano.",
+        "media": "Campi obbligatori: file immagine e testo alternativo italiano. Titolo e traduzioni sono facoltativi. Formati JPEG, PNG o WebP; massimo 8 MB. Dopo il caricamento, approva l’immagine nella sua scheda di modifica per usarla sul sito.",
+        "settings": "Campi obbligatori: telefono, email e tutti i testi italiani. Social e traduzioni sono facoltativi. Scegli Bozza per preparare i dati, Pubblicato per mostrarli sul sito."
+      },
+      "search": "Cerca nell’elenco"
+    }
   },
   "media": {
     "choose": "Scegli immagini",
